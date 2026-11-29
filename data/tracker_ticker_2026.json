@@ -1,6 +1,6 @@
 {
  "metadata": {
-  "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+  "pulled_at": "2026-11-29T16:19:38.472907+00:00",
   "window": {
    "transactions_start": "2026-11-22",
    "transactions_end": "2026-11-29"
@@ -48,7 +48,7 @@
    {
     "source": "MLB StatsAPI transactions",
     "status": "ok",
-    "fetched": 415,
+    "fetched": 416,
     "kept": 99,
     "note": "window 2026-11-22..2026-11-29, FA codes SFA,DFA,TR,REL,CLW,OUT,DES; 0 FA-code row(s) skipped with no description and no player name"
    },
@@ -98,7 +98,7 @@
     "source": "MLB Trade Rumors (TEX)",
     "status": "ok",
     "fetched": 15,
-    "kept": 10,
+    "kept": 12,
     "note": ""
    },
    {
@@ -224,7 +224,7 @@
     "source": "MLB.com (TEX)",
     "status": "ok",
     "fetched": 25,
-    "kept": 3,
+    "kept": 5,
     "note": ""
    },
    {
@@ -265,8 +265,8 @@
    {
     "source": "Google News (Tarik Skubal)",
     "status": "ok",
-    "fetched": 44,
-    "kept": 44,
+    "fetched": 30,
+    "kept": 30,
     "note": "links are Google redirects; deduped on title+source"
    },
    {
@@ -279,8 +279,8 @@
    {
     "source": "Google News (Drew Rasmussen)",
     "status": "ok",
-    "fetched": 8,
-    "kept": 8,
+    "fetched": 9,
+    "kept": 9,
     "note": "links are Google redirects; deduped on title+source"
    },
    {
@@ -293,15 +293,15 @@
    {
     "source": "Google News (Sonny Gray)",
     "status": "ok",
-    "fetched": 18,
-    "kept": 18,
+    "fetched": 26,
+    "kept": 26,
     "note": "links are Google redirects; deduped on title+source"
    },
    {
     "source": "Google News (Kevin Gausman)",
     "status": "ok",
-    "fetched": 26,
-    "kept": 26,
+    "fetched": 23,
+    "kept": 23,
     "note": "links are Google redirects; deduped on title+source"
    },
    {
@@ -314,36 +314,36 @@
    {
     "source": "Google News (Luis Arraez)",
     "status": "ok",
-    "fetched": 10,
-    "kept": 10,
+    "fetched": 11,
+    "kept": 11,
     "note": "links are Google redirects; deduped on title+source"
    },
    {
     "source": "Google News (Foster Griffin)",
     "status": "ok",
-    "fetched": 33,
-    "kept": 33,
+    "fetched": 31,
+    "kept": 31,
     "note": "links are Google redirects; deduped on title+source"
    },
    {
     "source": "Google News (Michael King)",
     "status": "ok",
-    "fetched": 18,
-    "kept": 18,
+    "fetched": 28,
+    "kept": 28,
     "note": "links are Google redirects; deduped on title+source"
    },
    {
     "source": "Google News (Seiya Suzuki)",
     "status": "ok",
-    "fetched": 53,
-    "kept": 53,
+    "fetched": 52,
+    "kept": 52,
     "note": "links are Google redirects; deduped on title+source"
    },
    {
     "source": "Google News (Brandon Lowe)",
     "status": "ok",
-    "fetched": 21,
-    "kept": 21,
+    "fetched": 27,
+    "kept": 27,
     "note": "links are Google redirects; deduped on title+source"
    },
    {
@@ -364,7 +364,7 @@
  },
  "items": [
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Bravos de Margarita released RHP Valentin Linarez.",
@@ -376,7 +376,7 @@
    "move_type": "REL \u2014 Released"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Cleveland Guardians signed free agent LHP Foster Griffin.",
@@ -388,7 +388,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Atlanta Braves signed free agent RHP Tyler Mahle.",
@@ -400,7 +400,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Cleveland Guardians designated DH Jos\u00e9 Tena for assignment.",
@@ -412,7 +412,7 @@
    "move_type": "DES \u2014 Designated for assignment"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Atlanta Braves signed free agent LF Mauricio Dub\u00f3n.",
@@ -424,7 +424,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Tiburones de La Guaira released RHP Caleb Freeman.",
@@ -436,7 +436,7 @@
    "move_type": "REL \u2014 Released"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Baltimore Orioles signed free agent CF Luis Robert Jr..",
@@ -448,7 +448,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Arizona Diamondbacks signed free agent RHP Kona Takahashi.",
@@ -460,7 +460,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Aguilas del Zulia released RF Justyn-Henry Malloy.",
@@ -472,7 +472,7 @@
    "move_type": "REL \u2014 Released"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Navegantes del Magallanes released RHP Andre Granillo.",
@@ -484,7 +484,7 @@
    "move_type": "REL \u2014 Released"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Minnesota Twins signed free agent RHP Kevin Ginkel.",
@@ -496,7 +496,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Detroit Tigers signed free agent SS Ha-Seong Kim.",
@@ -508,7 +508,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Colorado Rockies designated LHP Hayden Harris for assignment.",
@@ -520,7 +520,7 @@
    "move_type": "DES \u2014 Designated for assignment"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Toronto Blue Jays signed free agent RHP Kaima Taira.",
@@ -532,7 +532,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Kansas City Royals designated RHP Mitch Spence for assignment.",
@@ -544,7 +544,7 @@
    "move_type": "DES \u2014 Designated for assignment"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Detroit Tigers signed free agent RHP Luis Gil.",
@@ -556,7 +556,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Detroit Tigers designated SS Tsung-Che Cheng for assignment.",
@@ -568,7 +568,7 @@
    "move_type": "DES \u2014 Designated for assignment"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Detroit Tigers designated RHP Beau Brieske for assignment.",
@@ -580,7 +580,7 @@
    "move_type": "DES \u2014 Designated for assignment"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "San Diego Padres signed free agent LHP JoJo Romero.",
@@ -592,7 +592,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Kansas City Royals signed free agent 3B Alec Bohm.",
@@ -604,7 +604,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Colorado Rockies signed free agent LHP David Peterson.",
@@ -616,7 +616,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Pittsburgh Pirates traded C Henry Davis to Arizona Diamondbacks for 1B Tim Tawa.",
@@ -628,7 +628,7 @@
    "move_type": "TR \u2014 Traded"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Pittsburgh Pirates traded C Henry Davis to Arizona Diamondbacks for 1B Tim Tawa.",
@@ -640,7 +640,7 @@
    "move_type": "TR \u2014 Traded"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Washington Nationals signed free agent LHP A.J. Puk.",
@@ -652,7 +652,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Venados de Mazatlan traded RHP Gerardo Gutierrez to Algodoneros de Guasave.",
@@ -664,7 +664,7 @@
    "move_type": "TR \u2014 Traded"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Detroit Tigers signed free agent SS Trey Sweeney to a minor league contract.",
@@ -676,7 +676,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "San Francisco Giants signed free agent LHP Erik Rivera to a minor league contract.",
@@ -688,7 +688,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Cincinnati Reds signed free agent RF Dominic Fletcher to a minor league contract.",
@@ -700,7 +700,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "New York Mets signed free agent 1B Paul Goldschmidt.",
@@ -712,7 +712,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "San Diego Padres signed free agent LHP Yeremy De Leon to a minor league contract.",
@@ -724,7 +724,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Cincinnati Reds signed free agent C Tyler Stephenson.",
@@ -736,7 +736,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Los Angeles Dodgers signed free agent RHP Tink Hence to a minor league contract.",
@@ -748,7 +748,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Atlanta Braves signed free agent CF Michael Helman to a minor league contract.",
@@ -760,7 +760,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "San Diego Padres signed free agent C Nelson Quiroz to a minor league contract.",
@@ -772,7 +772,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Cleveland Guardians signed free agent LHP Kris Bubic.",
@@ -784,7 +784,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Washington Nationals signed free agent RHP Luis Curvelo to a minor league contract.",
@@ -796,7 +796,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Philadelphia Phillies signed free agent 3B Brett Harris to a minor league contract.",
@@ -808,7 +808,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Milwaukee Brewers designated DH Tyler Black for assignment.",
@@ -820,7 +820,7 @@
    "move_type": "DES \u2014 Designated for assignment"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "New York Mets signed free agent LHP Tarik Skubal.",
@@ -832,7 +832,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "New York Yankees signed free agent RHP Jonathan Lo\u00e1isiga.",
@@ -844,7 +844,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "New York Mets signed free agent C Hayden Senger to a minor league contract.",
@@ -856,7 +856,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Toronto Blue Jays signed free agent RHP Yeuris Jimenez to a minor league contract.",
@@ -868,7 +868,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "San Diego Padres signed free agent OF Alan Rambalde to a minor league contract.",
@@ -880,7 +880,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Cincinnati Reds signed free agent SS Leo Balcazar to a minor league contract.",
@@ -892,7 +892,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Los Angeles Dodgers signed free agent 1B Eric Wagaman to a minor league contract.",
@@ -904,7 +904,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "New York Mets signed free agent LHP Darwinzon Hern\u00e1ndez.",
@@ -916,7 +916,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Houston Astros signed free agent RHP Joander Suarez to a minor league contract.",
@@ -928,7 +928,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Philadelphia Phillies signed free agent RHP Andrew Hoffmann to a minor league contract.",
@@ -940,7 +940,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Cleveland Guardians signed free agent C Andy Yerzy to a minor league contract.",
@@ -952,7 +952,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "RHP Alejandro Chavez elected free agency.",
@@ -964,7 +964,7 @@
    "move_type": "DFA \u2014 Declared free agency"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Seattle Mariners signed free agent SS Liover Peguero to a minor league contract.",
@@ -976,7 +976,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Detroit Tigers signed free agent LHP Jake Miller to a minor league contract.",
@@ -988,7 +988,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Houston Astros signed free agent RHP Matt Sauer to a minor league contract.",
@@ -1000,7 +1000,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "New York Mets designated RHP Jack Anderson for assignment.",
@@ -1012,7 +1012,7 @@
    "move_type": "DES \u2014 Designated for assignment"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "San Francisco Giants signed free agent LF Victor Bericoto to a minor league contract.",
@@ -1024,7 +1024,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Minnesota Twins signed free agent RHP Ryan Harvey to a minor league contract.",
@@ -1036,7 +1036,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Chicago Cubs signed free agent LHP Trevor Rogers.",
@@ -1048,7 +1048,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Chicago Cubs signed free agent 3B Teruaki Sato.",
@@ -1060,7 +1060,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Milwaukee Brewers signed free agent RHP Antonio Senzatela.",
@@ -1072,7 +1072,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "New York Mets designated RHP Yunior Tur for assignment.",
@@ -1084,7 +1084,7 @@
    "move_type": "DES \u2014 Designated for assignment"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "San Francisco Giants signed free agent CF Kenedy Corona to a minor league contract.",
@@ -1096,7 +1096,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Philadelphia Phillies signed free agent RHP Mois\u00e9s Chace to a minor league contract.",
@@ -1108,7 +1108,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Toronto Blue Jays signed free agent LF Rhylan Thomas to a minor league contract.",
@@ -1120,7 +1120,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Pittsburgh Pirates signed free agent RHP Carlos Guzman to a minor league contract.",
@@ -1132,7 +1132,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Tampa Bay Rays signed free agent RHP Alexander Cornielle to a minor league contract.",
@@ -1144,7 +1144,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Texas Rangers signed free agent RF Bryce Johnson to a minor league contract.",
@@ -1156,7 +1156,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "San Diego Padres signed free agent SS Jose Devers to a minor league contract.",
@@ -1168,7 +1168,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Toronto Blue Jays signed free agent RHP Eury Saldana to a minor league contract.",
@@ -1180,7 +1180,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Milwaukee Brewers signed free agent SS Braden Shewmake to a minor league contract.",
@@ -1192,7 +1192,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "New York Yankees signed free agent LHP Tim Hill.",
@@ -1204,7 +1204,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Arizona Diamondbacks signed free agent RHP Sandy Gaston to a minor league contract.",
@@ -1216,7 +1216,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "New York Mets signed free agent SS Eddys Leonard to a minor league contract.",
@@ -1228,7 +1228,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Athletics signed free agent RHP Houston Roth to a minor league contract.",
@@ -1240,7 +1240,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Philadelphia Phillies signed free agent C Ricardo Olivar to a minor league contract.",
@@ -1252,7 +1252,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Houston Astros signed free agent RHP Nestor Lorant to a minor league contract.",
@@ -1264,7 +1264,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Athletics signed free agent LHP Adam Seminaris to a minor league contract.",
@@ -1276,7 +1276,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Athletics signed free agent CF Brayan Buelvas to a minor league contract.",
@@ -1288,7 +1288,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Washington Nationals signed free agent RHP Hagen Danner to a minor league contract.",
@@ -1300,7 +1300,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Baltimore Orioles signed free agent RHP Freddy Peralta.",
@@ -1312,7 +1312,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "New York Yankees signed free agent LHP Brent Suter.",
@@ -1324,7 +1324,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Chicago White Sox signed free agent SS Eduardo Garcia to a minor league contract.",
@@ -1336,7 +1336,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Detroit Tigers signed free agent RHP Connor Brogdon to a minor league contract.",
@@ -1348,7 +1348,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Chicago Cubs signed free agent RHP Bruno L\u00f3pez to a minor league contract.",
@@ -1360,7 +1360,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Atlanta Braves signed free agent LHP Charlie Barnes to a minor league contract.",
@@ -1372,7 +1372,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Texas Rangers signed free agent C Darrien Miller to a minor league contract.",
@@ -1384,7 +1384,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "New York Mets signed free agent RHP Matt Canterino to a minor league contract.",
@@ -1396,7 +1396,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Leones del Caracas released RHP Julio Rodriguez.",
@@ -1408,7 +1408,7 @@
    "move_type": "REL \u2014 Released"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Leones del Caracas released RHP Zak Kent.",
@@ -1420,7 +1420,7 @@
    "move_type": "REL \u2014 Released"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Leones del Caracas released RHP Connor Van Scoyoc.",
@@ -1432,7 +1432,7 @@
    "move_type": "REL \u2014 Released"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Washington Nationals signed free agent RHP Marc Church to a minor league contract and invited him to spring training.",
@@ -1444,7 +1444,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Texas Rangers signed free agent 2B Frainyer Chavez to a minor league contract.",
@@ -1456,7 +1456,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Kansas City Royals signed free agent LHP Caleb Thielbar.",
@@ -1468,7 +1468,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Cleveland Guardians signed free agent RHP Jairo Iriarte to a minor league contract and invited him to spring training.",
@@ -1480,7 +1480,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "New York Yankees signed free agent LHP Yonerson Garcia to a minor league contract.",
@@ -1492,7 +1492,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "New York Yankees signed free agent LHP Diego Rincones to a minor league contract.",
@@ -1504,7 +1504,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Washington Nationals signed free agent LHP Jared Simpson to a minor league contract and invited him to spring training.",
@@ -1516,7 +1516,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Houston Astros signed free agent LHP CD Pelham to a minor league contract.",
@@ -1528,7 +1528,7 @@
    "move_type": "SFA \u2014 Signed free agent"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Leones del Caracas released RHP Sandy Gaston.",
@@ -1540,7 +1540,7 @@
    "move_type": "REL \u2014 Released"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "SIGNED",
    "source": "MLB StatsAPI transactions",
    "title": "Caribes de Anzoategui released RHP Josimar Cousin.",
@@ -1552,7 +1552,84 @@
    "move_type": "REL \u2014 Released"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "MLB.com (TEX)",
+   "title": "OF Luke Raley heading to Rangers on 1-year deal (source)",
+   "link": "https://www.mlb.com/rangers/news/luke-raley-rangers-contract",
+   "player": "",
+   "team": "Rangers",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T16:08:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Four Lesser Free Agents The Orioles Must Pursue Before The Lockout - Sports Illustrated",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX0tXeHVhd25CQ2ZJRHdtd1ZXLXgxUUJVd3gwM0FHdllmNTdGTEh1NFl0YjVDYmpTUzN2R0lHRUM3NXl5d3phS3FyMUdOeVNnSG83cEV2WnYycHdZeUJVYVRwdTJIYnE5SWN2cS1SLXRkQWNka0ZXdjhWZWNFU1hYZmxtLUpycmgxTUhWT1VpWEVpMG9rNUhoN2szckxncUlPU1NmbWdpZE5WVU90ek5Xd05FcVczZw?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T16:07:46+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "MLB Trade Rumors (main)",
+   "title": "Reds To Sign Enyel De Los Santos",
+   "link": "https://www.mlbtraderumors.com/2026/11/reds-to-sign-enyel-de-los-santos.html",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T16:06:49+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "MLB.com (TEX)",
+   "title": "Rangers adding Imanaga to rotation on 3-year deal (sources)",
+   "link": "https://www.mlb.com/rangers/news/shota-imanaga-rangers-contract",
+   "player": "",
+   "team": "Rangers",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T16:02:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Michael King)",
+   "title": "Padres\u2019 Quiet Offseason Continues Even After Notable Signing - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDc4RTZUNlVqRWFSaDFBOG5BdHJyYmVqbHViaU1qcDhiSjRNUV9sZWh3dTEtQzlCdnpvVzN2VGluRTVvRHJHRFlvV1VWRkxOOVlPN3otWjV2VDlRakxPUmRwVVA0eVNlR3VibTZKNHJKbEFjQno2VHpKWDd3WGV6RE1MNE5MRFBuazBPc3NfTmlON1VH?oc=5",
+   "player": "Michael King",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T16:00:20+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "With Free Agency Focus On Pitching, What Will Giants' Outfield Look Like in 2027? - Sports Illustrated",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSjNTVHdZaEZaQTFVZWl4Szl5MDRIWkNmYi1aNDBHZVNhNC16MDN1SjNYa2xocjhJWHFXeWtZR3hpRXd1TENrMjJ2YlRnRFJLZEZxbjFhTmNyUEtrcXVLSGJfZi1XajJqcFNTWmZhUFk2RnVSR0E5U0NpZ3lvYlc1c2JTNmVqM1BkeWw4NlRuU2RfdGhJMU5NSXpUWE14amxHSFA2UkpfZHFLbFVWMERIemZzTQ?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T16:00:01+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "ESPN news",
+   "title": "Former Cub Imanaga agrees with Rangers on $51M deal, sources say",
+   "link": "https://www.espn.com/mlb/story/_/id/50632981/imanaga-join-rangers-pitching-staff-3-year-deal-sources-say",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T15:56:09Z"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Luis Arraez)",
    "title": "All of the 2026-2027 free agents, position by position - MLB.com",
@@ -1560,10 +1637,10 @@
    "player": "Luis Arraez",
    "team": "",
    "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-29T10:15:00+00:00"
+   "source_pubdate": "2026-11-29T15:38:48+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Foster Griffin)",
    "title": "All of the 2026-2027 free agents, position by position - MLB.com",
@@ -1571,10 +1648,10 @@
    "player": "Foster Griffin",
    "team": "",
    "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-29T10:15:00+00:00"
+   "source_pubdate": "2026-11-29T15:38:48+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Brandon Lowe)",
    "title": "All of the 2026-2027 free agents, position by position - MLB.com",
@@ -1582,10 +1659,395 @@
    "player": "Brandon Lowe",
    "team": "",
    "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-29T10:15:00+00:00"
+   "source_pubdate": "2026-11-29T15:38:48+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Rangers signing LHP Shota Imanaga on three-year, $51M deal as AL West finally gets on the free agency board - CBS Sports",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWnlLdi1mdDNZLVkzVGJtZVpoWDNsakJmTnpvbkNfN20xUjQwWllTUGNMQ2VSc2JmaXFvMWd4eVhGMGpNVFlxREcxeFZhbHBqaDM0Y1pTQ01DcGhFQkVfZGowVDFRZ1RGNk1Db0kyX1BJWGJnTFZMQUhtWjJTQ3FPZTlNVFdkQU5pdnYza0E0UQ?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T15:32:52+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Foster Griffin)",
+   "title": "MLB: Shota Imanaga Waves Goodbye to Cubs! Japanese All-Star Stuns with Blockbuster Deal Out West - Al Bat",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUjR1RWUtWTBLdjZDUFZDallpNG5PV01QV2hLRHY3azNkMVlDUVFSYmctdVdYelNZbkVUNmVOUlBVak11blBoR0U5UU9WaDRBcXVaczNBUjJrZm5wcGc1Mm1qcE5udk1iQW5fcFB6X2otVjNoM04tOEg1cDNOcHVXQmc3OUxwZmpaRlNpRFBMY1U5NnNsdXRQcmpBOUpsR01WTkJieWFLN0FLWi1aZlhHV1Q3N1l5NDBEeDRxWjFZZC1TTDZkWW1ISVFLVnZveXRxRGoyTEIzX2RSUdIB3wFBVV95cUxQSHJMNVhObXJiLWFPSnlENjIxeG02cmV2UEpYTS01SWkyY2E2RmdBSUtuc3h3QnZ2Xy1fT1E4X3VZVVVwLWlHcVRtNmx4UG5rOUJ5VmNRdTdvazhzQkQwdWh3VU13ejFKamowRlJ5cGNOTTlEY1lBNkoxeWpGbGFSWHJTVjExWUVnUFVLSXU3ZFlZT21BMVVwa0dqZV9NMjlldldiY3NXQUlTMEZYUURPN1NjZy1naFdSdHhVem11Vm1FaGE5eTBFOFJveHh0TTN6SklxdGtGUHB2bnBMZ0kw?oc=5",
+   "player": "Foster Griffin",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T15:30:23+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "ESPN news",
+   "title": "Fantasy baseball reactions to MLB offseason trades, signings",
+   "link": "https://www.espn.com/fantasy/baseball/story/_/id/50318517/fantasy-baseball-hot-stove-trades-free-agent-signings-2027",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T15:26:56Z"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Texas Rangers land former Cubs starting pitcher Shota Imanaga in MLB free agency - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUUNXekxOM3hfVElVQ1lNMjVmdUIyQ1BPY01SWUtJTEwtbUdfQnhtelZnbkp0WkhmMDBqeUdwcXJGWWstZ3AzeTAycHNQLWJEY0Q4NW56aGRLMFZiUjNDeWtRMEphUElJYlI5eTVuejdWQ3dQc1l1ZzEwTnc5NjNBRnM2aVZ1M1VuUzY4?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T15:20:20+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "MLB Trade Rumors (main)",
+   "title": "Rangers To Sign Luke Raley",
+   "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T15:12:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "MLB Trade Rumors (TEX)",
+   "title": "Rangers To Sign Luke Raley",
+   "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html",
+   "player": "",
+   "team": "Rangers",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T15:12:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Imanaga to the Rangers, per reports - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWTk2Qy1NSXo0R2piblhnZjVCRFZNcUFNV1Z3T2ZEcTNsWWdkRGpNTVN5UlZKYWNCYmpaY0J1OHh4ZjhNSnBkcnhGYUF4Qm1tVkg2NFdRUjVna045ZHdrWl9zbmgwWFFZQ2hlQ2pubGM4cFEtZ2pGZFI3dENGTGR3MTV2SjRwVHc?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T15:00:47+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "\"Nobody wants to play in Toronto\" is dead, Blue Jays win three free agent bidding wars in a week - Jays Journal",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNlhINDk4WjFXOXN5dE4wM0QxOThIenRjQlo1OUtyb2Z1S0RKQXFaU1FKU0FrQkgxdzBCMUJmVklLS3IzRmQ0YlhuTG1VNEdkTkpGNEtWZ2pCblB6Zk9NamlWcGE1V1ptZXpEbkJ6Q21FY1FSMm51emV4OUszMS1hNXVudEpWQmVZZTRHN3dNc2VZa0xFQVU2OGJpSlBHNUt2UUdPR2Q2RzZiTTVLa2NnVnBjQ2Z6elRZ?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T15:00:02+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Tigers' promising international free agency pipeline could be wiped out by new CBA - Motor City Bengals",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZmNPU3BQa200aWc2cUNxQ2JNUFZRTnFIRy1fZmh1UkZxWGltalJ3bDBISTdYVm9Bcmh6QzhuQmZqeTY3b2xsOGVQSzdGVEUxbEVXeGFNSHpqNXloNE96TW9PalRpRGdlRXd3Mm5ETm9UNjAyVWVkQVBDVUdRbUVkdVFfOHBoUk5vUjk1UngzZEVVYzRWemRWNVQ3a1B0WHlLUXlxeDl5Nk5uMUw1NTBj?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T14:58:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Foster Griffin)",
+   "title": "Rangers reportedly sign fan favorite ex-Cubs All-Star pitcher with 3.45 ERA - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMjh3bnZzYVdNQTV1bm1vWGt1aFVMTElDRjVJSVVRa0N3b0luN0dJSTNoMjQ3ZngzeHdKaU54eTJwa3MtZ1llTVFIZzByREN5QzhNNjNyZnhTX0EwbU5SV3dGTFhCYU11SHZOSlBlVHlia29MMkZ3b09DR29ITmxTcGdlcGJzWE1rNTNDQ3pwcUdPMFk?oc=5",
+   "player": "Foster Griffin",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T14:55:58+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Shota Imanaga, Rangers agree to deal (source) - MLB.com",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hQWdoam9qV0tOUk5BTkhpNENnTmNidS03Z0FRR0tDWjl3NXQyZzZzbnBOaEZIakJpQlJnX1piQlR1YXhURHZHWlZ6T3BiU21PaGNmRS1xSGlVRUVrOG9wcktGa0lFejBOWHVoOVVGTTE0UQ?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T14:54:39+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "MLB Trade Rumors (main)",
+   "title": "Rangers To Sign Shota Imanaga",
+   "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-shota-imanaga.html",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T14:46:27+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "MLB Trade Rumors (TEX)",
+   "title": "Rangers To Sign Shota Imanaga",
+   "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-shota-imanaga.html",
+   "player": "",
+   "team": "Rangers",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T14:46:27+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Rangers To Sign Shota Imanaga - MLB Trade Rumors",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HaDNmYnRhRXJDQ3NmblhEOFVlT1NxWjJIbGZXak5iaGt2VElnakpJblc0YVBwcGpIMFplc2k1dEcxT2JoN2tyZklpRDFlQVJjOThxb3BEcUk5cWdaUVJXTGNkT0I0VExuSVNYR2FOZ0cwcUVlTmEzZDhqeFlOQQ?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T14:46:27+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Drew Rasmussen)",
+   "title": "MLB Notebook: Blue Jays load up as spending spree across baseball accelerates ahead of potential lockout - Boston Sports Journal",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUzRSd2JzVjVTTkNCSVJRWGJUQzBJLV9YamlzVFFLR1BqT0pHM0FUNnlpMGxSOENNSUFKcl9Jb3FGaGYxeWdSOTY2NC1SRUtIRDkxVkNnMGZLa1NFTXVHdmluTmg5RF93Z1l0d1ZaN0xMb0cyUU1KVnBRdDRDeDJ6dmNRX3VLN2ZuUi1femNYOGxtWTJQdWd1VjJSVjRYUjItWVRWVy0yVUg0SGdFTmRNbzBNcXpIanlQYURkOVhTV0RobWkzR29ESjVVUHVrSHM4MlBLOGlzNWRBUUJ6Y3dhTUVSZjU?oc=5",
+   "player": "Drew Rasmussen",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T14:06:49+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "MLB Trade Rumors (main)",
+   "title": "Tigers Sign Gregory Santos To Minor League Deal",
+   "link": "https://www.mlbtraderumors.com/2026/11/tigers-sign-gregory-santos-to-minor-league-deal.html",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T14:05:46+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "The Opener: Pitching Market, Benge, Opening Day 2027 - MLB Trade Rumors",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbl91RzgzYldsbjNPbW9pUkhUV29sRzE4cWh5SUR3dHptVFV4T1Zad21wbUluMmNBeGttdFdWWWowOUVkUHZYTF9DeXU0RVBCMFVZNzhmUG5fOC1yZGJHc3d0X2VxcldCTHRtQjV0RWhxb1otMVctVzNBb2IwcGcxVnNIRXFIZjJNb3NFeENUUU00QUFsX25hQg?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T14:00:55+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Are the Braves finished adding free agents? - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZDAtWnZ1VWR6WjNNWElPX3pULUNjWDJPY3ZrT0wyRVJtWkI5eEZGdGNKekxBdzUxX091MjZBbDNqYTZwZEZiYWxaRC1QeWhQTmRDZTg0cVdONFJpUDc2RXp6MzdQOW0zV0dEU2gycVcwMk8xOUZyMzBhVlBtdnR6VjhzTDFnQ0NBZS1mNXhCMkw?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T14:00:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Padres Notes: Adrian Morejon Signs, Free Agent Starter Joins Cardinals, SD Targeting 4 Players - Sports Illustrated",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMkhjLWR4OUZkMWdEYml4ckMzamxoTTBmOG9uc0VtRDJwbThFU3JkSnpMWWhLTi1XenlRZzl0enZ1ZVk0Mmp5ZkZ5NnQ5bnpXUVJ0Wmc5RnRrM1k4RVhiNDNTbTV1VHd4d1Z2UFJTRnNtWTNaV1F6Q3pHcGhKZ1k5R2psRkdkSG9DcDQ5X0xYVkotRDBZUkM2UDFXTWliQVdFTlJMVTJnbnNmZHdvaXBMUDZxWnU5OUh0T3VZb0h0cEI3V3V6?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T13:59:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Tarik Skubal)",
+   "title": "Dodgers Notes: Alex Vesia Signs, LA Targeting Orioles All-Star in Trade, Tarik Skubal Replacement Options - Sports Illustrated",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVmRvYzNJN1l5aE5hVnF5VG1jODFSQjNVWVpWTnN0NTFNci0zdnpwTDU0SGh5cFlET1dtQWRkX3JiYlZ3UUxfR2o0V1RQSk5ETU9mYjVGYnJtWXhjbkN3OEhCeGFTcFNMMlhWbVB3REg4WGk5TjlYTURYS1FYbFBvaDNwaXU1RjdGNjhaZWtiLV93aXpvMmMzUlV1NF9lbFZWenFJTDVYd1ZYZ3BIeHpsdDNlSXV5dUMyWjR6dG5QVmN1VFFrcC1fMllGMHJYcE14?oc=5",
+   "player": "Tarik Skubal",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T13:59:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "MLB.com (CHC)",
+   "title": "Active Cubs agree on deal with lefty reliever Yarbrough (source)",
+   "link": "https://www.mlb.com/cubs/news/ryan-yarbrough-cubs-contract",
+   "player": "",
+   "team": "Cubs",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T13:40:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Twins continue busy offseason, signing free agent Edmundo Sosa to a two-year deal - Star Tribune",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1BuUEdmUkNyQ04tbUZIUjF2UGo1U1VyU1FTOTAxQ0NKMnhraW9Bamo4NjRIc0VmQXhBWkpjZ3dibFZrSXhNcTVXUmp2V3k0bnN5cHRHNFVHVWhHWFN4Q2IyVUY0YV8zbk5fd0R6a2VQd25YcXM1Zi1FUVhnRWkwZjJDcW55czdkYm9QV3RrYTlLRzB6R1ZQSlJCWGFjenZfcjFsdGp0a0pnTml0aFp3QmlERmlfSk9wTkdPZjZn?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T13:28:40+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Sonny Gray)",
+   "title": "Twins continue busy offseason, signing free agent Edmundo Sosa to a two-year deal - Star Tribune",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1BuUEdmUkNyQ04tbUZIUjF2UGo1U1VyU1FTOTAxQ0NKMnhraW9Bamo4NjRIc0VmQXhBWkpjZ3dibFZrSXhNcTVXUmp2V3k0bnN5cHRHNFVHVWhHWFN4Q2IyVUY0YV8zbk5fd0R6a2VQd25YcXM1Zi1FUVhnRWkwZjJDcW55czdkYm9QV3RrYTlLRzB6R1ZQSlJCWGFjenZfcjFsdGp0a0pnTml0aFp3QmlERmlfSk9wTkdPZjZn?oc=5",
+   "player": "Sonny Gray",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T13:28:40+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Luis Arraez)",
+   "title": "Twins continue busy offseason, signing free agent Edmundo Sosa to a two-year deal - Star Tribune",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1BuUEdmUkNyQ04tbUZIUjF2UGo1U1VyU1FTOTAxQ0NKMnhraW9Bamo4NjRIc0VmQXhBWkpjZ3dibFZrSXhNcTVXUmp2V3k0bnN5cHRHNFVHVWhHWFN4Q2IyVUY0YV8zbk5fd0R6a2VQd25YcXM1Zi1FUVhnRWkwZjJDcW55czdkYm9QV3RrYTlLRzB6R1ZQSlJCWGFjenZfcjFsdGp0a0pnTml0aFp3QmlERmlfSk9wTkdPZjZn?oc=5",
+   "player": "Luis Arraez",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T13:28:40+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Brandon Lowe)",
+   "title": "Twins continue busy offseason, signing free agent Edmundo Sosa to a two-year deal - Star Tribune",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1BuUEdmUkNyQ04tbUZIUjF2UGo1U1VyU1FTOTAxQ0NKMnhraW9Bamo4NjRIc0VmQXhBWkpjZ3dibFZrSXhNcTVXUmp2V3k0bnN5cHRHNFVHVWhHWFN4Q2IyVUY0YV8zbk5fd0R6a2VQd25YcXM1Zi1FUVhnRWkwZjJDcW55czdkYm9QV3RrYTlLRzB6R1ZQSlJCWGFjenZfcjFsdGp0a0pnTml0aFp3QmlERmlfSk9wTkdPZjZn?oc=5",
+   "player": "Brandon Lowe",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T13:28:40+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "ESPN news",
+   "title": "2026-27 MLB free agency, trade grades: Offseason analysis",
+   "link": "https://www.espn.com/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T12:54:56Z"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Foster Griffin)",
+   "title": "Foster Griffin\u2019s Return Costs One Guardian His Roster Spot - Guardians Nation",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdkhYNXQzd3BkWHFwN1p1UVpCVDNpWHJIZFFKb2RMdDR3SERKVWg3TmZ4dmFNOEg3Yl9BakRKdGlqWEYwTlB3WHBvZmZ2ZXZaeGVjQjRLOXlkdjNtam1Ec1JSSmtRY0FCamhtd0VQOUlweWkyZG90WUZLSmt5d2xZYlJYZndQTUhrSDhoVTRDb3JYdlZK?oc=5",
+   "player": "Foster Griffin",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T12:47:22+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Luis Arraez)",
+   "title": "Alec Bohm Sends Phillies Message Immediately After Exit - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdG5Va1lJam1rX1Fld0l5bElsWTBfWmstMXdTY3NNSGpTMUR3SGhUTTljZGEwRVZweV9xLUpvYjNDek1aOFJjNVRqU0FNU0RLb2wwM3JfTTR4N0h6WjdzTzZGRGQ1NWFPbk5xWjZtVlA0SUJqaUFMdVczb1k0VmtXVURUcmZ2OVFPQllXRElR?oc=5",
+   "player": "Luis Arraez",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T12:30:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "3 Brewers Free-Agent Targets Shed Light on Team's Approach in Final Burst Before Lockout - Brewer Fanatic",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYkQ3S2pLRVpNTGltblNiVEdwd3h3T1ZRc3E3TVJnQnVxb0tRRFM0VmY2NV9oNXRfRDg1VUtGSW01UzBkTWZPZHhBWExPY2ZweHNlSnpMN2Z1UC1qaVpHbEJCS05aX2JJZFY5dFdQVkNNWmsydGdlUDBnTkNaUHQtWWE4TVI0dEdnMTRwRC1JdzR5RmhlYnNqMlNEVWtrbnNzNUx0TTlJc1F1eDQtODFJQ3JaVzlMQWJsV0NZMHJFYmxtVXR5aTJfWE5oVFhxcFVkQnRWQk9JZzI5SWpVTlVwLWZVUWd4QQ?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T12:29:23+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Sunday Morning Coffee Thoughts - Beyond the Monster",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ITUVRME5VNldZQTVycVlnSzB2SXh1YW9xcU51RzZNclFnWmp4d21CWGRxZjdwcUloY2VvU0xyMU5VaGNtQm9qNi1hMWJhRlpJVUZNLXFIR1F4LWVzZ3JMUUZSSlpWNmlrR1N6NWd6QWxTSzU3ZHVNc3dleDJ5TTA?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T12:01:11+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Isaac Paredes)",
+   "title": "A swap of one-year contracts could work out well for Phillies and Astros - That Balls Outta Here",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnplRWVZRzVVenJWMkl6WHlxNEdPcEVRMm1KclJna1lQTGdyMUFVWUFTbjY5WTZzRWZONWVGRzVVcnpqSElYUkJMT3NtdFU0RHVmclNoUzRIcUlWazFId3VKeHRqZ1RqX3J4ZW1TZFQxMUhjb1ViWkw3b0JzQ0otZGltQnZOSkV2ZGlOYml1ZzRCbWI2MExxTVBMb01SZGU5b0E?oc=5",
+   "player": "Isaac Paredes",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T12:00:04+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Will the Red Sox sign any last-minute free agent pitchers before the lockout? - Over the Monster",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdzFHZFNCR080LWd3SG5mNGRQdHQ0SGtxNUF1eGxiTGNjQkJDUGdoUzdrR2h0d3NNbHk4WXVtMm1wUVp4YVNRSDdnOW93ekN3bVZGYTBtLU9qRi13OENkSWVEc09xTnYzUXRVUTg3MFNWQ0w5a0FxeWhFdGl3Wmg2Q2JUM2Z5Qy1kTFh1bVkxMTlwY1ZsU1VJSVZzcnJnRlcxZ0ZTT0pUZjQxek1zSVJyZExXZWtRcGh5V0FMVy1qSXJCYW9ZUkRBeVlmdw?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T11:41:33+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Drew Rasmussen)",
+   "title": "Drew Rasmussen Is Too Valuable for Tampa Bay Rays to Consider Trading - roundtable.io",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdllQU1BqN1NMdE8wTVdLUmlYWmRwLWZ2NTBfRVdzRVRwZ3dOTi1MNTcya3BjcFVhWE8yS3dad1E2TUNQeXJnbElVbFFsMUNELWZIcG15ak5IeU5VTmp2Skh0SUZ6QmpTQXBiREh1Xy1uRkpIWlNCbzFYMXVKcExrN2pTeVBhZnJWR2xpdWhVUkFiWmtPbmZYMFdzd2JaU3lITjJSYmhLaWxpbndOREZ4SElGQUUydw?oc=5",
+   "player": "Drew Rasmussen",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T11:14:46+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Drew Rasmussen)",
+   "title": "Drew Rasmussen Is Too Valuable for Tampa Bay Rays to Consider Trading - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOalctTndRMHpMbUJpbTJsNjlhUGtZOGlpRVlnZFljRTNjaDlBRkZ3WldhVzZ1Rjc5eHktY3oybjlWMmZXSWZXOTFlU3g1dG9GYlNaOVJqMHg3aUcxVW00VV9SeVZhcm9TTk1va0lWTFI1WER3OFE2cVZ3Y2tuWEVONTNWWi1nSGtMSzNPbkZBcw?oc=5",
+   "player": "Drew Rasmussen",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T11:03:18+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Marlins target Alex Vesia signs $39 million deal with rival Mets - Fish On First",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaE9aOXFlU1M0TUVVUE5yc0cwYUF4bnJMZUxPQ1FiOFp4Z2gyVnFZb3ZsSDNEQzNBZlYwT2pGekhKRlQxeUJJRjEtbExrM3JQVGppaXNzOU1CR3Y1TU1jclMyX19pUFJHRGdnTk5sOTBoTHV2b2RycS1Ydkg1aUlhck9TOENuT1NfTDhz?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T10:38:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (William Contreras)",
    "title": "Cubs, on a spending spree as they chase the Brewers, know \u2018we have to get better\u2019 - The New York Times",
@@ -1596,7 +2058,18 @@
    "source_pubdate": "2026-11-29T10:04:43+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Fantasy Baseball Offseason Tracker: Blue Jays score big with Jazz Chisholm, Adrian Morejon in free agency - CBS Sports",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNLS1MdTY1OGg5TlAzdU1DT19CdHh2amlZdUZBbXRYMkxZcnprUGFQSWtUOUhKQ3FKa3BqdEVxanJsVE5tRDlNY1ppNkFyd25mZUE2MHd3TkNpMVNZTHNMZkh4TENhT2N0ZDl0UlBvMlBDNjFLNmNqMmVyS1JnQ1dqS21GbEE4WVBmb2k5RHFDS2piZ1lzVFpfY1daaGhPNmdrbncyYkZuOEtCMVhOWGtwcUlSLUQ5dUR4Q3pnY004OVRoMUxsT0J6UnJwakxMRlM4LU1UYXVFdFlSUVZraXotS0tkMjg4cmc?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T09:15:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (William Contreras)",
    "title": "Milwaukee Withstands Rays\u2019 Comeback Attempt for 3-2 Game 1 World Series Victory - NGSC Sports -",
@@ -1607,18 +2080,40 @@
    "source_pubdate": "2026-11-29T08:44:59+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
-   "source": "Google News (Isaac Paredes)",
-   "title": "Hanshin Tigers Close In on Christopher Morel - Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY2trY1dqTXBmNU53Uk5XOV9lYXAtWUZURk51MU50NmFMa21JLUhVdXdLbE55UEYxakluVm4zbC0tVmZDZG5BWUJ6dEp6VnRPVTNVMmVyQy1DU2wwQks5bG1ybmFNeHRkUjVDX2Q2LV8taTVRR3g3M1BqYnBpZ1BSOFdoT2RGSXBEZGlTSWc1Zw?oc=5",
-   "player": "Isaac Paredes",
+   "source": "Google News (Sonny Gray)",
+   "title": "Which righty starter could balance Red Sox's rotation? - MLB.com",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd2tXeHNaYU1WYW4tUzhrdmNzQUdZZGJwVVZwTHFlNlNqTzV4bk1ZbUhUNTRpX2l4NHNwQ2xyTFFZal9xSEhrTjFyRm5QUkx1Y3BHNUlYci12NDljQzY3ZFpWZVB0cDZXQ1JrVHl5QlIxcS02TEZ6RDF1VUdoeFVwRHJFSERKd2duemxVdldzZW8?oc=5",
+   "player": "Sonny Gray",
    "team": "",
    "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-29T08:02:57+00:00"
+   "source_pubdate": "2026-11-29T08:26:20+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "RotoWire",
+   "title": "Luke Raley: Signing with Texas",
+   "link": "https://www.rotowire.com//baseball/player/luke-raley-15646",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T07:30:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Blue Jays, Adrian Morejon agree to historic five-year, $115M contract - Sportsnet.ca",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTjRKWlBUVXJhNlFtbEdOeFFzLVVRYzlxVEE0OEYwWmd4Ul9qZmE2OVUxR0VCRS1LZThrNUhuczFnTlJ6SHo3TGdDbVlqbXRhMVIwRXdibEFfSVhDczd1OFluc24xbjBwZkRmbmtLTlRFTXdYVzRwdTVWbENtazhkN1hoZXd3aEdvb2JTQkQ1RDhfVUlocWRwYV9VaUZFYVZmR2JCMFA2a1BHa3IzZ1oybQ?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T06:46:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "White Sox rumors: Chicago targeted Adrian Morejon before signing Nick Martinez - Yahoo Sports",
@@ -1629,29 +2124,29 @@
    "source_pubdate": "2026-11-29T06:37:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
-   "title": "2026-27 MLB free agency, trade grades: Offseason analysis - ESPN",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN2o2OEh6M0FtOHNreTJ4ejJQSzZ5RHFYd3FaaUdodXdLcHBIVGUtT3p6aW1xVFZ5VTJEdUY4czZxcGs4U1BkdnBmN0gwX0N4YjI1Rld0OThKQVRYaDJWbld3NDZDdkVoZmRtUWpkVTZZU3JQMzZBcDNPazZ6MU1kSXFsWVVwelJhTjFza1E4eG9YTzF3?oc=5",
+   "title": "Rangers, Shota Imanaga agree to three-year deal - NBC Sports",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVGVVcEJPWW9ROTVKaU5VOFRBNlpQSzFWbmJfQ25BYzEzNjM3WnJvT3hpa1draDloU0JMZ0NaeWlVLWNFM3dncGw3bmdETG5mX05ON3JzMktzS1p2dDNVZDhISl9ORVNQSFRzRzNZcWpCemVxM0s3UWVTTW1BNmVxb3I4eEc2elg1eFp0bllQOUNSWm1kRGpzdl8wYUItcWlzWk1sV0t2WW9pbmVjVnNBNnN3?oc=5",
    "player": "",
    "team": "",
    "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-29T05:46:30+00:00"
+   "source_pubdate": "2026-11-29T05:53:08+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
-   "source": "Google News (Tarik Skubal)",
-   "title": "2026-27 MLB free agency, trade grades: Offseason analysis - ESPN",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN2o2OEh6M0FtOHNreTJ4ejJQSzZ5RHFYd3FaaUdodXdLcHBIVGUtT3p6aW1xVFZ5VTJEdUY4czZxcGs4U1BkdnBmN0gwX0N4YjI1Rld0OThKQVRYaDJWbld3NDZDdkVoZmRtUWpkVTZZU3JQMzZBcDNPazZ6MU1kSXFsWVVwelJhTjFza1E4eG9YTzF3?oc=5",
-   "player": "Tarik Skubal",
+   "source": "Google News (Trevor Rogers)",
+   "title": "Cubs, Rangers Get Interesting Trade Idea Involving Jacob deGrom - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMGRacEM5X1FBa3BjaG40U3VxdWlZTHptcGl0UkpFeVF6N1BWOC1GWWtTVzcwNFVBdVRaWG9PNmN0TTlKanVjY3pIVlM2Mk15d1R2cDlveG1xWUhvdWE1NjFrS0ViTG5YLXp5dEtJMTU1OWp5U2ZZU1A0RHhCRnNRMWlpQVNHRl9WeG9yUnVFQlpFUQ?oc=5",
+   "player": "Trevor Rogers",
    "team": "",
    "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-29T05:46:30+00:00"
+   "source_pubdate": "2026-11-29T05:29:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Dodgers\u2019 Free Agent List Grows With 12 More Players Hitting the Market - DodgersBeat",
@@ -1662,7 +2157,7 @@
    "source_pubdate": "2026-11-29T05:24:07+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "MLB Trade Rumors (main)",
    "title": "Blue Jays To Sign Adrian Morejon",
@@ -1673,7 +2168,7 @@
    "source_pubdate": "2026-11-29T05:01:19+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "MLB Trade Rumors (TOR)",
    "title": "Blue Jays To Sign Adrian Morejon",
@@ -1684,7 +2179,7 @@
    "source_pubdate": "2026-11-29T05:01:19+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "MLB Trade Rumors (main)",
    "title": "KBO\u2019s Lotte Giants Re-Sign Victor Reyes",
@@ -1695,7 +2190,7 @@
    "source_pubdate": "2026-11-29T05:00:17+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "5 questions about free-agent market after flurry of moves - MLB.com",
@@ -1706,7 +2201,7 @@
    "source_pubdate": "2026-11-29T04:41:10+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Michael King)",
    "title": "5 questions about free-agent market after flurry of moves - MLB.com",
@@ -1717,18 +2212,29 @@
    "source_pubdate": "2026-11-29T04:41:10+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
-   "title": "Edmundo Sosa \u2014 one of the sparkplugs of this era of Phillies baseball \u2014 moves on in free agency - North Penn Now",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVm00TlR1bXE0ZFRzc3Q5TDVPZWN1eUE5NEhsQXRMcnhTdXNRam8wOWcwQ1lyOVVnQ2ZReDc4N3Z4azJnNS02VmJJWk5fTVVkLUREcFZ6bk9EYUM4S3E1T2ZrUFZRaXF0NXZjUGRlNzE5dWE2X3FoaDVObHBNUmk5eFNrSzZBWEZuV3VBRkZBSGhvQkJHN3FV?oc=5",
+   "title": "Edmundo Sosa \u2014 one of the sparkplugs of this era of Phillies baseball \u2014 moves on in free agency - Central Bucks Now",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX0phOEhaOWgyR2ZaUDd4NDFVLW1tRDUwSlNRb0tEd0k2Slh5Z2Jxc0gtVDVBdGFabFFhdmF3ZDJZUnF2ajZNcjNqbEdHYzhPd09seGtieXBnZkp4a3FUWkJOWXBWS2JYSDA2VFRTVEd3cG5sSVNQYmJhMDg3ZVdROUloc1NnN1RlSllLQWNadHVvQ0d3anN3aDdUT1o?oc=5",
    "player": "",
    "team": "",
    "statsapi_transaction_id": null,
    "source_pubdate": "2026-11-29T04:36:48+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Foster Griffin)",
+   "title": "Guardians DFA infielder after Foster Griffin signing - ClutchPoints",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOUVuS01qamhiTGo0WDZZdTEwSEFpVVJNZkpuTHpObDNDaG5rN29zN0xyOGwzZ3dsREZFNnoyTnhDSWJkTEhMODVlYmUyU0V1UWM5R05oQWVfbFNDTnJQRXNFZVdlZU04LTNYT0h1VE9jRVFjMkF0R09oQ3lrX0tjMTdSVFFXeHphdVFWd1l6bHdjUzNZZW0tNTZMVUQzbERCN3hvYkpSOEIySW9pNkV4R2p0dVhKUnBu?oc=5",
+   "player": "Foster Griffin",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T04:35:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "MLB off-season transaction tracker: The top free-agent signings and trades - Sportsnet.ca",
@@ -1739,7 +2245,7 @@
    "source_pubdate": "2026-11-29T04:29:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Kevin Gausman)",
    "title": "MLB off-season transaction tracker: The top free-agent signings and trades - Sportsnet.ca",
@@ -1750,7 +2256,7 @@
    "source_pubdate": "2026-11-29T04:29:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Few Free-Agent Shortstops Remain After Mauricio Dubon's $30 Million Deal - Sports Illustrated",
@@ -1761,7 +2267,7 @@
    "source_pubdate": "2026-11-29T04:26:15+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Twins, utility man Sosa agree to 2-year contract (report) - MLB.com",
@@ -1772,7 +2278,7 @@
    "source_pubdate": "2026-11-29T04:25:44+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "MLB Trade Rumors (main)",
    "title": "Twins To Sign Edmundo Sosa",
@@ -1783,7 +2289,7 @@
    "source_pubdate": "2026-11-29T04:25:37+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Luis Arraez)",
    "title": "3 free agents Diamondbacks must sign before expected MLB lockout - ClutchPoints",
@@ -1794,7 +2300,18 @@
    "source_pubdate": "2026-11-29T04:02:29+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Michael King)",
+   "title": "3 free agents Diamondbacks must sign before expected MLB lockout - ClutchPoints",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb0JIVkY4Z3J2X1NQaUVqR282UTdrVWZxRFAzbE1zcDl4ZG5STzVsR29tUEhDNHlPNmZuOWhlZlBVTXh6a3RuX0JST2NIOUJHYWZUcWRnM2s2Rk1GZXY4a1U4RG81bGgwMjJOUEFKNTVkU01wa0dSZVNiT1JabmJBTW02SlVsWmJiU1RqcjM0WGp6SVFHUXZ0clUxakF4RlMxLXFVTkozdVU1dGQ1OEl4N3hOVHY?oc=5",
+   "player": "Michael King",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T04:02:29+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Seiya Suzuki)",
    "title": "Yankees Making Late Push to Sign Cubs Free Agent Seiya Suzuki - Sports Mockery",
@@ -1805,7 +2322,7 @@
    "source_pubdate": "2026-11-29T03:50:39+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "MLB.com (TOR)",
    "title": "Blue Jays continue spree, add Morejon on 5-year, $115 million deal (source)",
@@ -1816,7 +2333,7 @@
    "source_pubdate": "2026-11-29T03:50:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "The Latest On Seiya Suzuki\u2019s Market - MLB Trade Rumors",
@@ -1827,7 +2344,7 @@
    "source_pubdate": "2026-11-29T03:36:10+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Seiya Suzuki)",
    "title": "The Latest On Seiya Suzuki\u2019s Market - MLB Trade Rumors",
@@ -1838,7 +2355,51 @@
    "source_pubdate": "2026-11-29T03:36:10+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Brandon Lowe)",
+   "title": "3 free agents Guardians must sign before expected MLB lockout - ClutchPoints",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNFhSNkVGeE9ZSzBISjdEbkFzN25WaTR6bmNsTEQ0eWctTFlmdHdOZDEzTlV4b1gwSllkVlFsa01KOUF3eHREWTBvcWRTTEdvaHRjQk1IWTJrbXRjOTMyc2JDSXc2NzgyZWIwNUdIUGgtc2l2WmZ4dVR5ZzA3MTEyQlM0Zi1VZzFsdXFCUjJCYTljZXV2aTV3a1BIcGk3TGU4MmxzZFBfTlMzbDNpbmdr?oc=5",
+   "player": "Brandon Lowe",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T03:34:16+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Brandon Lowe)",
+   "title": "3 free agents Cubs must sign before expected MLB lockout - ClutchPoints",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3JYYkZpZFE2aGlmMmxEajlLNmdQNXdwZHF6bFgtTF9OeEdZQW9FZlBObF96YXF0T2dTRGR1dkczWEQ4UVhGVzc2aDBNdFVKeGxvRHJzR0k4Y1AybURsWHVUUGpFcEx6X1B6enlLNnVJTDBNRDFObml1bVliSlBVM2RtS3RGLWw4RHNXTGphR2Npd0cxal9vbllxQTBldFE?oc=5",
+   "player": "Brandon Lowe",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T03:34:16+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Before landing Nick Martinez, the White Sox had their eyes on a bigger target - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV05MRjVsYS16VkxhekZ2cTdfamJRUWxjSko2TWI5NjhFcW5MQ0FVaXRTcm1BWXo2VXlfWEdMYTJWYlRTbGNLeVNyM0ZaeDZmS0NhMU9Db2VXX3kzQ0RpMHlxV1lyR1REZnlxRnlwSkdhT3R3RGpjNUpFTnVzWTVVdk5DcTlnYVRrVjR1aWV1VTN6Qmx1M2c?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T03:17:38+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Sonny Gray)",
+   "title": "MLB offseason analysis: Blue Jays, Mets spending big - theScore",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRnVQMnJCQ1hvTWthYjctQndBZlJ5dkdLVjNSMXhDOGFYRlhoQlAxbHQ0SExrblNZNjAtRmh1Y0VRcTgtUVVVdzNvUTJpaXZMOGRTRTBwSGhGRVRyTHhvQVBkVUV1RUpjOVJUM3c4dnRTNGtFd0xEdlpUT1ZYd1YtUDlEc1l1UjJISDI0Sk45alVaNkRybTQ0?oc=5",
+   "player": "Sonny Gray",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T03:16:27+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Kevin Gausman)",
    "title": "MLB offseason analysis: Blue Jays, Mets spending big - theScore",
@@ -1849,7 +2410,7 @@
    "source_pubdate": "2026-11-29T03:16:27+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Foster Griffin)",
    "title": "MLB offseason analysis: Blue Jays, Mets spending big - theScore",
@@ -1860,7 +2421,7 @@
    "source_pubdate": "2026-11-29T03:16:27+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Cubs Play It Safe, Sign Japanese Free Agent Pitcher Hiromi Itoh - Sports Mockery",
@@ -1871,7 +2432,7 @@
    "source_pubdate": "2026-11-29T03:03:51+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Tampa Bay Rays Have an Even Bigger Starting Rotation Problem Looming in 2028 - Yahoo Sports",
@@ -1882,7 +2443,7 @@
    "source_pubdate": "2026-11-29T03:00:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Drew Rasmussen)",
    "title": "Tampa Bay Rays Have an Even Bigger Starting Rotation Problem Looming in 2028 - Yahoo Sports",
@@ -1893,7 +2454,7 @@
    "source_pubdate": "2026-11-29T03:00:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Seiya Suzuki)",
    "title": "3 free agents Blue Jays must sign before expected MLB lockout - ClutchPoints",
@@ -1904,18 +2465,7 @@
    "source_pubdate": "2026-11-29T02:57:49+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Top free agent targets remaining for the Braves - SportsTalk ATL",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrLWNQR3UwUnN2OTJxRFBYZ2p0UmVlNV9KSnIwMHluX1ByQ1lzSEZXNXhRSWpna3M1eUpVWEhUVEZnd21JZEhtQjJmN05GaWhjblVxVXRNSzQwNTNsTEpVeWY4QXNlVnVlMVhYaEwtNW05Vy1UTkdndElTWUczU1k?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-29T02:35:35+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "MLB Trade Rumors (main)",
    "title": "Mets To Sign Leody Taveras To Minor League Deal",
@@ -1926,29 +2476,18 @@
    "source_pubdate": "2026-11-29T02:34:05+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
-   "source": "Google News (Kevin Gausman)",
-   "title": "Sources: Mets extend OF Carson Benge on 8-year, $130M deal - ESPN Philippines",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTWxnbjlRN0F6VTVHcnNfbTR1VEg3VmJfVndFTXIxUTQwZkFOM1lrSXdKVXRFMWVvTWZrb25GcDc4T2JHcnJRbG56MFJRam1ON1RSb0FzQ3NpM3RxcWZzTGxLc3ZxMHFzWFZfNnRrOWtXOGtNVUx2STFXMWdHdnBTTlloTmRwUzJXT1ZtT2R1dGM1dHBjM01lZA?oc=5",
-   "player": "Kevin Gausman",
+   "source": "Google News (MLB free agency)",
+   "title": "Alex Vesia\u2019s wife posts cute announcement of $39M Mets deal and Dodgers fans are reeling - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZlUxVnR6MXF3eGNKd0lJOUk0N1Z6YVlwWGJ0aGxnSS1zWFVGTTVwazNfRHRZcTdfck9oTGZjLU12YUNDQnFBNm5Ga2VCSVNkd2RHSjA4Nmxfb0NDVkVDQzRySTgwLUZaWlk4SkxKaFY5OUZrQV85OFNSbURkVWhnV0xoQWM1UQ?oc=5",
+   "player": "",
    "team": "",
    "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-29T02:27:28+00:00"
+   "source_pubdate": "2026-11-29T02:29:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Brandon Lowe)",
-   "title": "Sources: Mets extend OF Carson Benge on 8-year, $130M deal - ESPN Philippines",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTWxnbjlRN0F6VTVHcnNfbTR1VEg3VmJfVndFTXIxUTQwZkFOM1lrSXdKVXRFMWVvTWZrb25GcDc4T2JHcnJRbG56MFJRam1ON1RSb0FzQ3NpM3RxcWZzTGxLc3ZxMHFzWFZfNnRrOWtXOGtNVUx2STFXMWdHdnBTTlloTmRwUzJXT1ZtT2R1dGM1dHBjM01lZA?oc=5",
-   "player": "Brandon Lowe",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-29T02:27:28+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Tarik Skubal)",
    "title": "MLB's Pre-Lockout Frenzy: Skubal's Record Deal Becomes Official, Cubs Spend Big on Sato, Blue Jays Land Chisholm, and More - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
@@ -1959,7 +2498,7 @@
    "source_pubdate": "2026-11-29T02:19:47+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Sonny Gray)",
    "title": "Did the Braves dodge a bullet with Sonny Gray landing in Minnesota? - SportsTalk ATL",
@@ -1970,18 +2509,18 @@
    "source_pubdate": "2026-11-29T02:02:03+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
-   "title": "Dodgers Miss Out on Reported Free Agent Infield Target - Dodgers Nation",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdUduay1xOHRnRmFNSzZfSDJQeEQ4eU42WFFQVmwyRHlNSThxTjZBUm12RzM4RkFQTE9SUHptT0k4OVl1VXo4YWxuS1dFcnNTeW1YSVZvRGtxTkdBUDRjRGRnV3g3aGRlYWNwd0R4S0hNVmhscUFlQkNJRDNkRndqNG1XcnQtdEk3Y052LURhT1BVMENVQVVR?oc=5",
+   "title": "Dodgers Miss Out on Reported Free Agent Infield Target - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMzBSWENvZ2p3cUgwbjhsVkxWcjZiSWVKU2ZfamRZZ0FlRk1Qb3dzUGRmRWhaeXdvdGtFSjFpaWdwbEtld3NnTzNSWm81VFZvMllxWGNheTlWbzczLThxMm8zZTVvS1c1SDdVQjBLZVFvRnVUMzU1QTJhWGJMcDJzTS1lVkVhTTExZWZXM3Zn?oc=5",
    "player": "",
    "team": "",
    "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-29T02:00:56+00:00"
+   "source_pubdate": "2026-11-29T02:00:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Dodgers Free Agent Alex Vesia Signs With NL Rival - Yahoo Sports",
@@ -1992,7 +2531,7 @@
    "source_pubdate": "2026-11-29T02:00:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Yankees Face Sharp Criticism After Missing Free Agent Opportunities - Yahoo Sports",
@@ -2003,7 +2542,7 @@
    "source_pubdate": "2026-11-29T01:51:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Tarik Skubal)",
    "title": "How Mets have already spent over $700 million this MLB offseason - Yahoo Sports",
@@ -2014,7 +2553,7 @@
    "source_pubdate": "2026-11-29T01:50:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Reds To Sign Frankie Montas - MLB Trade Rumors",
@@ -2025,18 +2564,7 @@
    "source_pubdate": "2026-11-29T01:44:48+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "3 free agents Brewers must sign before expected MLB lockout - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVVhsVmxneHpZTUtnMy0td3ZMcFB0WUtfVS10NGt5dGlSSVk0WXRrNkxiTXRvenhqNl9na2lsUDZ5dmVTZ1g0X1VyaTAzbk1EZTlZUDloN0g5REpSenZKZER6WmlyMjRmeWFJVnJZRUZOWm10X1dkUldlcmNvRHVDV0dhN2djdw?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-29T01:42:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Brandon Lowe)",
    "title": "Yankees Named \u2018Best Fit\u2019 for Silver Slugger, Jazz Chisholm Jr. Replacement - Heavy.com",
@@ -2047,7 +2575,7 @@
    "source_pubdate": "2026-11-29T01:42:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Cubs Free Agent Pipe Dream Signs Shocking Deal - Sports Mockery",
@@ -2058,7 +2586,7 @@
    "source_pubdate": "2026-11-29T01:40:34+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Kansas City Royals Miss Out on $120 Million Outfielder - Yahoo Sports",
@@ -2069,7 +2597,7 @@
    "source_pubdate": "2026-11-29T01:37:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Trevor Rogers)",
    "title": "Cubs agree to sign another pitcher after Hiromi Itoh, Trevor Rogers additions - ClutchPoints",
@@ -2080,29 +2608,7 @@
    "source_pubdate": "2026-11-29T01:31:29+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "How will Yankees pivot after losing out on pair of free-agent lefty relievers? - MLB.com",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTHc3SFFabHVCeWRvYkhvMm9BWl9vMTFGSkd0M3ZTR0FVU0tVdWFyb3Q5WHdQRFRFUjlxQXppZmp4dkw3emNQVHAzYzJmSVZTQ1FRX3JTc1FPVFVvanBRLUlMeVZwT2JoWG9JQ3VnRXJmSU0wVGQ0T2dETjBHSXZIOWEyONIBjwFBVV95cUxNaUpPb18zVVJFTGYxMWZnaWtEQlJUWGhJRlowVVVjdUhXXzNQRDctU1VzQmg5QmNHRmRKb3kzSjFqRDdYT2NjX0ZyQjFRRGl4NFdVdUp5anQya0RJdUJUT2pPOU51blRrUHJvbTJiZFhsTEtWTHBWYTR3Wi1qdXlxYlJEYVdlbHhCUXluV2pkdw?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-29T01:28:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Luis Arraez)",
-   "title": "How will Yankees pivot after losing out on pair of free-agent lefty relievers? - MLB.com",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTHc3SFFabHVCeWRvYkhvMm9BWl9vMTFGSkd0M3ZTR0FVU0tVdWFyb3Q5WHdQRFRFUjlxQXppZmp4dkw3emNQVHAzYzJmSVZTQ1FRX3JTc1FPVFVvanBRLUlMeVZwT2JoWG9JQ3VnRXJmSU0wVGQ0T2dETjBHSXZIOWEyONIBjwFBVV95cUxNaUpPb18zVVJFTGYxMWZnaWtEQlJUWGhJRlowVVVjdUhXXzNQRDctU1VzQmg5QmNHRmRKb3kzSjFqRDdYT2NjX0ZyQjFRRGl4NFdVdUp5anQya0RJdUJUT2pPOU51blRrUHJvbTJiZFhsTEtWTHBWYTR3Wi1qdXlxYlJEYVdlbHhCUXluV2pkdw?oc=5",
-   "player": "Luis Arraez",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-29T01:28:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "ESPN news",
    "title": "Sources: Mets extend OF Carson Benge on 8-year, $130M deal",
@@ -2113,18 +2619,7 @@
    "source_pubdate": "2026-11-29T01:24:30Z"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "ESPN news",
-   "title": "2026-27 MLB free agency, trade grades: Offseason analysis",
-   "link": "https://www.espn.com/mlb/story/_/id/50473334/2026-27-offseason-free-agency-trade-grades",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-29T01:23:12Z"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "MLB Trade Rumors (main)",
    "title": "Guardians Designate Jos\u00e9 Tena For Assignment",
@@ -2135,7 +2630,7 @@
    "source_pubdate": "2026-11-29T01:20:48+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Why Seiya Suzuki should be a top target for the Padres - Friars on Base",
@@ -2146,7 +2641,7 @@
    "source_pubdate": "2026-11-29T01:10:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Tarik Skubal)",
    "title": "Why Seiya Suzuki should be a top target for the Padres - Friars on Base",
@@ -2157,7 +2652,7 @@
    "source_pubdate": "2026-11-29T01:10:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Seiya Suzuki)",
    "title": "Why Seiya Suzuki should be a top target for the Padres - Friars on Base",
@@ -2168,7 +2663,7 @@
    "source_pubdate": "2026-11-29T01:10:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "3 free agents Astros must sign before expected MLB lockout - Yahoo Sports",
@@ -2179,7 +2674,40 @@
    "source_pubdate": "2026-11-29T01:05:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "MLB Free Agency Heats Up as Lockout Looms - NGSC Sports -",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wZEJham5nNXJUeHMyaXVma1N0R1h2amhUakotV19wYjJmSWxfVWptVDg2Wm9BNWIyVk9FZl81VHUwU0FzYVU0LWp4dzFpSGxYbmNiRlFONGk4aUFKNTlxdkl5a19qM3QzcGloM2d4RWd2NFk?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T01:03:28+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Michael King)",
+   "title": "MLB Free Agency Heats Up as Lockout Looms - NGSC Sports -",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wZEJham5nNXJUeHMyaXVma1N0R1h2amhUakotV19wYjJmSWxfVWptVDg2Wm9BNWIyVk9FZl81VHUwU0FzYVU0LWp4dzFpSGxYbmNiRlFONGk4aUFKNTlxdkl5a19qM3QzcGloM2d4RWd2NFk?oc=5",
+   "player": "Michael King",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T01:03:28+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Brandon Lowe)",
+   "title": "MLB Free Agency Heats Up as Lockout Looms - NGSC Sports -",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wZEJham5nNXJUeHMyaXVma1N0R1h2amhUakotV19wYjJmSWxfVWptVDg2Wm9BNWIyVk9FZl81VHUwU0FzYVU0LWp4dzFpSGxYbmNiRlFONGk4aUFKNTlxdkl5a19qM3QzcGloM2d4RWd2NFk?oc=5",
+   "player": "Brandon Lowe",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T01:03:28+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Brandon Lowe)",
    "title": "3 free agents White Sox must sign before expected MLB lockout - ClutchPoints",
@@ -2190,7 +2718,7 @@
    "source_pubdate": "2026-11-29T01:02:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Seiya Suzuki Using Cubs Signing To Boost His Free Agent Price Tag - Sports Mockery",
@@ -2201,7 +2729,7 @@
    "source_pubdate": "2026-11-29T01:01:14+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Seiya Suzuki)",
    "title": "Seiya Suzuki Using Cubs Signing To Boost His Free Agent Price Tag - Sports Mockery",
@@ -2212,7 +2740,7 @@
    "source_pubdate": "2026-11-29T01:01:14+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "3 Free Agents Astros Should Aggressively Pursue Before Looming Lockout - Sports Illustrated",
@@ -2223,7 +2751,7 @@
    "source_pubdate": "2026-11-29T01:00:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Drew Rasmussen)",
    "title": "Tampa Bay Rays Should Still Consider Trading Shane McClanahan This Offseason - Yahoo Sports",
@@ -2234,7 +2762,7 @@
    "source_pubdate": "2026-11-29T01:00:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Mets agree to extend Carson Benge on $130 million contract - Yahoo Sports",
@@ -2245,7 +2773,7 @@
    "source_pubdate": "2026-11-29T00:54:40+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Tarik Skubal)",
    "title": "Mets agree to extend Carson Benge on $130 million contract - Yahoo Sports",
@@ -2256,7 +2784,7 @@
    "source_pubdate": "2026-11-29T00:54:40+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Keeping track of all the moves you might have missed over the holiday - MLB.com",
@@ -2267,7 +2795,7 @@
    "source_pubdate": "2026-11-29T00:47:08+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Brandon Lowe)",
    "title": "3 free agents Brewers must sign before expected MLB lockout - ClutchPoints",
@@ -2278,7 +2806,7 @@
    "source_pubdate": "2026-11-29T00:42:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Foster Griffin)",
    "title": "Foster Griffin and Cleveland Guardians finalize $48 million, 3-year contract - Yahoo Sports",
@@ -2289,18 +2817,7 @@
    "source_pubdate": "2026-11-29T00:37:39+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Drew Rasmussen)",
-   "title": "How will AL champs' rotation stack up for 2027? - MLB.com",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPMlRoRXBzVTFNaTF1R0ItMFlSY3RXTXF1b3VDV0RucG12TVNheTNDRmxleTU0Z05DNkNkbDhYNW5IcU95UWVyLWU1VHBhWkpnYzQ5MjNGYUJCTFAxQjhVanN3a1RIamFZSlcxa1EyYW5nZw?oc=5",
-   "player": "Drew Rasmussen",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-29T00:37:01+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "MLB Trade Rumors (main)",
    "title": "Reds To Sign Frankie Montas",
@@ -2311,7 +2828,7 @@
    "source_pubdate": "2026-11-29T00:35:14+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Reds agree to contract worth up to $9.5 million with ex-Mets pitcher - Yahoo Sports",
@@ -2322,7 +2839,7 @@
    "source_pubdate": "2026-11-29T00:33:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "3 free agents Guardians must sign before expected MLB lockout - Yahoo Sports",
@@ -2333,7 +2850,7 @@
    "source_pubdate": "2026-11-29T00:31:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Foster Griffin)",
    "title": "3 free agents Guardians must sign before expected MLB lockout - Yahoo Sports",
@@ -2344,7 +2861,7 @@
    "source_pubdate": "2026-11-29T00:31:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Two top relievers land massive free-agent deals - Flashscore.com",
@@ -2355,7 +2872,7 @@
    "source_pubdate": "2026-11-29T00:28:40+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Blue Jays reassert themselves as free-agent heavyweights with megadeal for Adrian Morej\u00f3n - Yahoo Sports",
@@ -2366,18 +2883,29 @@
    "source_pubdate": "2026-11-29T00:25:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
-   "title": "Dodgers lose another free agent pitcher to Mets on $39 million contract - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05LTItbUhqYkNiQndSbVkwa0FuMUxGLXFLTUIzdWpuakY2T1dBcVlGMzctNk55RmRjX3ZhR3pUV2EyVUNOdlNwRkJZYTVFcjJZWVpj?oc=5",
+   "title": "Yankees lose 2 big-name free agents to rivals 20 minutes apart - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Eazl5MHFwby0wb1drRUg0ekRyN2pjSVllXzMzd2s3TW5MTUpGRDJQc1I2VlZ2UlZla3dldHRKYTVGeUZwcDNIMTZtaElVaVBsU3k4?oc=5",
    "player": "",
    "team": "",
    "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-29T00:10:43+00:00"
+   "source_pubdate": "2026-11-29T00:08:42+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Foster Griffin)",
+   "title": "Guardians Officially Re-Sign Foster Griffin in New Roster Moves - roundtable.io",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUXltdE5IbU5ZNWN5b1ZGUTBQLWNNc0VQY0lkdks2UWxDQzY1S0VrRzNuOUxYSXl6TEY5YzlicFZheHc5cHZ6bVZRQndUTEs3bkhTNG1ta1B3MzJONVVLWmd3VlB5ZmkwOXI3eHRfcUxSTXFsUkVSTV9fZkZEVGFVOTZMOTN2MjRES21yS0FnWnpQWUJrMndLZ0gwQVlPdlE2V3VPbkVRNk51eG9zaFRzZg?oc=5",
+   "player": "Foster Griffin",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T00:08:42+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Seiya Suzuki)",
    "title": "Yankees Reportedly Becoming 'Late Entrants' For Seiya Suzuki Makes No Sense - Yahoo Sports",
@@ -2388,7 +2916,7 @@
    "source_pubdate": "2026-11-29T00:08:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "MLB Trade Rumors (main)",
    "title": "Mets To Sign Alex Vesia",
@@ -2399,7 +2927,95 @@
    "source_pubdate": "2026-11-29T00:05:30+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Foster Griffin)",
+   "title": "Guardians Officially Re-Sign Foster Griffin in New Roster Moves - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWdrWmNoYW8wS2FBNmZXcjN0NzBMQzZWUWNhR2dRVnMxa1BZTjI4VGlWU0VHYUlYdWMtTFRrbC1uR3MtcmFVOVVmdk9XbllIZURmNTVRY1Y3YTVHb1B5T0pTcnVoX25LendISHpNVmJTaGFVMElKYWZFMnEtNFJSd2FobjJrR2tHc0ZYQnlKbHpaQTd2VzZkY1N3SQ?oc=5",
+   "player": "Foster Griffin",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T00:05:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Brandon Lowe)",
+   "title": "3 free agents Astros must sign before expected MLB lockout - ClutchPoints",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObXJlbV95SkdscFNMb0tINllqMzdfQUl0dU85TzlUZGtQNmVDNWlLc1ZyckZ2THBlbi1ibGhRLUxKUno2YnA1MnplZ01FbnNkUy1tM09SNzZ2Z3lac200bFZyY1B2ZFdJU1E5TmZ1TzhzeFZkZkhNbW10S1VXVzNuQXZHRENEUXczZkhpSDFBczVHTVdWSmVWenlKLVV6aE1CZENYUA?oc=5",
+   "player": "Brandon Lowe",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T00:05:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "2026-27 MLB free agency, trade grades: Offseason analysis - ESPN",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHhuVzd3cG5xdEF6VFktWVduRnlwNG1BV0VtLUVfOEdNcUVsQlpKMnRocHlqcGhkZVljWGlrcG1PSWZzZkI2TmRhNVFWcVdyUlRXUGdSUnFSNm5HR05UaXVya1MwTnp3dDRnUzJxT1dtNUZ6MmpJZTc4VG5IXzQ2MUMwRExuVndna1JuUWEtYWg?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T00:04:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Tarik Skubal)",
+   "title": "2026-27 MLB free agency, trade grades: Offseason analysis - ESPN",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHhuVzd3cG5xdEF6VFktWVduRnlwNG1BV0VtLUVfOEdNcUVsQlpKMnRocHlqcGhkZVljWGlrcG1PSWZzZkI2TmRhNVFWcVdyUlRXUGdSUnFSNm5HR05UaXVya1MwTnp3dDRnUzJxT1dtNUZ6MmpJZTc4VG5IXzQ2MUMwRExuVndna1JuUWEtYWg?oc=5",
+   "player": "Tarik Skubal",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T00:04:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (William Contreras)",
+   "title": "2026-27 MLB free agency, trade grades: Offseason analysis - ESPN",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHhuVzd3cG5xdEF6VFktWVduRnlwNG1BV0VtLUVfOEdNcUVsQlpKMnRocHlqcGhkZVljWGlrcG1PSWZzZkI2TmRhNVFWcVdyUlRXUGdSUnFSNm5HR05UaXVya1MwTnp3dDRnUzJxT1dtNUZ6MmpJZTc4VG5IXzQ2MUMwRExuVndna1JuUWEtYWg?oc=5",
+   "player": "William Contreras",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T00:04:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Trevor Rogers)",
+   "title": "2026-27 MLB free agency, trade grades: Offseason analysis - ESPN",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHhuVzd3cG5xdEF6VFktWVduRnlwNG1BV0VtLUVfOEdNcUVsQlpKMnRocHlqcGhkZVljWGlrcG1PSWZzZkI2TmRhNVFWcVdyUlRXUGdSUnFSNm5HR05UaXVya1MwTnp3dDRnUzJxT1dtNUZ6MmpJZTc4VG5IXzQ2MUMwRExuVndna1JuUWEtYWg?oc=5",
+   "player": "Trevor Rogers",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T00:04:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Sonny Gray)",
+   "title": "2026-27 MLB free agency, trade grades: Offseason analysis - ESPN",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHhuVzd3cG5xdEF6VFktWVduRnlwNG1BV0VtLUVfOEdNcUVsQlpKMnRocHlqcGhkZVljWGlrcG1PSWZzZkI2TmRhNVFWcVdyUlRXUGdSUnFSNm5HR05UaXVya1MwTnp3dDRnUzJxT1dtNUZ6MmpJZTc4VG5IXzQ2MUMwRExuVndna1JuUWEtYWg?oc=5",
+   "player": "Sonny Gray",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T00:04:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Michael King)",
+   "title": "2026-27 MLB free agency, trade grades: Offseason analysis - ESPN",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHhuVzd3cG5xdEF6VFktWVduRnlwNG1BV0VtLUVfOEdNcUVsQlpKMnRocHlqcGhkZVljWGlrcG1PSWZzZkI2TmRhNVFWcVdyUlRXUGdSUnFSNm5HR05UaXVya1MwTnp3dDRnUzJxT1dtNUZ6MmpJZTc4VG5IXzQ2MUMwRExuVndna1JuUWEtYWg?oc=5",
+   "player": "Michael King",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T00:04:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "The Yankees and 3 MLB contenders that can\u2019t afford to cry poor in MLB free agency - FanSided",
@@ -2410,7 +3026,7 @@
    "source_pubdate": "2026-11-29T00:01:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Tarik Skubal)",
    "title": "The Yankees and 3 MLB contenders that can\u2019t afford to cry poor in MLB free agency - FanSided",
@@ -2421,7 +3037,7 @@
    "source_pubdate": "2026-11-29T00:01:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Isaac Paredes)",
    "title": "The Yankees and 3 MLB contenders that can\u2019t afford to cry poor in MLB free agency - FanSided",
@@ -2432,7 +3048,18 @@
    "source_pubdate": "2026-11-29T00:01:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Michael King)",
+   "title": "The Yankees and 3 MLB contenders that can\u2019t afford to cry poor in MLB free agency - FanSided",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbTZIaVkxdWdsaTE0WFFCM3F2WTJyTzdkNTVjbmhySHFDVFdwVXEwSS1RTWs0aHVGZnZRODh0UTBGSnZJb0hQTW01TmZ1cE90WkdiRUtnajh1X2o1Nmd6YzJJblBZLXdoNm5VQjhKbFVWM3YtYXVwT2xPbGw4MV9mQWtLV3Axc0gzY2V4S21NbllNeTFYZ0FINURUMnJTOG00cThiaWpaeXl3UQ?oc=5",
+   "player": "Michael King",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-29T00:01:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Phillies Perfect Free Agent Target Goes to Blue Jays for $115 Million - Yahoo Sports",
@@ -2443,7 +3070,7 @@
    "source_pubdate": "2026-11-29T00:00:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Grading Atlanta Braves Latest Free Agency Moves - Sports Illustrated",
@@ -2454,18 +3081,18 @@
    "source_pubdate": "2026-11-29T00:00:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
+   "source": "Google News (Michael King)",
    "title": "5 Free-Agent Starting Pitchers Tampa Bay Rays Should Target After Losing Nick Martinez - Yahoo",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNS1FTnR0LTlFSy01dTIyLXN4TkJ5czhqTUw2d1g3MDZtNVpMYk51RkliekVjWXNRX0VIRjVKT3lsX0tnWkxSX3J0b25hbmp1UDRvdzN6SDZ4QXF4MUlyWlhUMEhDRVlJZTA3MEZub2cxbWoyMHFsMHhhc2dLUGEzZjJNcGM?oc=5",
-   "player": "",
+   "player": "Michael King",
    "team": "",
    "statsapi_transaction_id": null,
    "source_pubdate": "2026-11-29T00:00:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Vesia agrees to $39 million, 3-year contract with Mets, who reach $130M, 8-season deal with Benge - Yahoo Sports",
@@ -2476,7 +3103,7 @@
    "source_pubdate": "2026-11-28T23:57:22+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Grading MLB's Biggest Offseason Moves: Blue Jays Stay Busy, Add A Top Reliever - FOX Sports",
@@ -2487,7 +3114,7 @@
    "source_pubdate": "2026-11-28T23:56:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Tarik Skubal)",
    "title": "Grading MLB's Biggest Offseason Moves: Blue Jays Stay Busy, Add A Top Reliever - FOX Sports",
@@ -2498,7 +3125,7 @@
    "source_pubdate": "2026-11-28T23:56:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Trevor Rogers)",
    "title": "Grading MLB's Biggest Offseason Moves: Blue Jays Stay Busy, Add A Top Reliever - FOX Sports",
@@ -2509,7 +3136,7 @@
    "source_pubdate": "2026-11-28T23:56:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Sonny Gray)",
    "title": "Grading MLB's Biggest Offseason Moves: Blue Jays Stay Busy, Add A Top Reliever - FOX Sports",
@@ -2520,7 +3147,7 @@
    "source_pubdate": "2026-11-28T23:56:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Kevin Gausman)",
    "title": "Grading MLB's Biggest Offseason Moves: Blue Jays Stay Busy, Add A Top Reliever - FOX Sports",
@@ -2531,7 +3158,7 @@
    "source_pubdate": "2026-11-28T23:56:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Biggest free-agent deals in Blue Jays history - MLB.com",
@@ -2542,40 +3169,18 @@
    "source_pubdate": "2026-11-28T23:54:47+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "3 Free Agent Outfielders the Marlins Could Sign - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWHdGb2E5d1d5dnBJSGN5b0JSSjdhazNLLUlyTFFqSHowam9YbnA2cC1PeC1ncWNIS2lZc1FlbllybkZvbjlXSTE2dk45Xy1XZW0wYmpMT1UwUlNtUVZVcVIzdFRBVkhFWE9Zci1TRXVieFlEc243QmxlRmE4WUdiN2pXNGh5Y1E?oc=5",
-   "player": "",
+   "source": "Google News (Kevin Gausman)",
+   "title": "Biggest free-agent deals in Blue Jays history - MLB.com",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOa25nekxMamdCTWpaaHplRmdVWGJ4VU1tTV9weWtHRFVMd19QMm1NMkoyWkRHRUltTjFYT3lFOElZa2hDUzE1SjlDdmFYdWRBX25RZEtFNk1PTXJVYUtQYkJjUDRDeFJYVkJZ0gF3QVVfeXFMT1dwcTNSQ2VDRTNIRXJtNGlWZFlCQjZJaHJwUWwtQUJOQzJQREZfc0N6RHR5Zmtzc09fMURmd1pBVWxqd2RTanViWjllb3RlY2EwcTFHUzJBaU1zM0F2aDJBSzJQNmRZaVVYcjdMTlFadlE2M0M3ZlU?oc=5",
+   "player": "Kevin Gausman",
    "team": "",
    "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T23:45:03+00:00"
+   "source_pubdate": "2026-11-28T23:54:47+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Mets pry Alex Vesia away from Dodgers with $39 million contract agreement - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa18xalQ5eHlPSDN0eWdhR0l5NFdYWFhfN3J4QUZqb284QTE4UFRjX0VtVFhFZFdjSUhpVHd0TV9wUzNBa2s0UXp3R2NSN1NZUjhINTFkTXk4d0dDcm5CcXl6OE95b0pKYUFHQnBDUEZuNUpNU1hnRU1IcXEtS1gxNUxpVQ?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T23:42:45+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Tarik Skubal)",
-   "title": "Mets pry Alex Vesia away from Dodgers with $39 million contract agreement - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa18xalQ5eHlPSDN0eWdhR0l5NFdYWFhfN3J4QUZqb284QTE4UFRjX0VtVFhFZFdjSUhpVHd0TV9wUzNBa2s0UXp3R2NSN1NZUjhINTFkTXk4d0dDcm5CcXl6OE95b0pKYUFHQnBDUEZuNUpNU1hnRU1IcXEtS1gxNUxpVQ?oc=5",
-   "player": "Tarik Skubal",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T23:42:45+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Foster Griffin)",
    "title": "Guardians officially reunite with All-Star pitcher - Yahoo Sports",
@@ -2586,7 +3191,7 @@
    "source_pubdate": "2026-11-28T23:41:02+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "3 Pitchers the Baltimore Orioles Can Target After Free Agency Update - Yahoo Sports",
@@ -2597,18 +3202,7 @@
    "source_pubdate": "2026-11-28T23:40:50+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "ESPN news",
-   "title": "Fantasy baseball reactions to MLB offseason trades, signings",
-   "link": "https://www.espn.com/fantasy/baseball/story/_/id/50318517/fantasy-baseball-hot-stove-trades-free-agent-signings-2027",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T23:38:24Z"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "MLB Trade Rumors (main)",
    "title": "Guardians To Re-Sign Foster Griffin",
@@ -2619,7 +3213,7 @@
    "source_pubdate": "2026-11-28T23:35:14+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Fantasy baseball reactions to MLB offseason trades, signings - ESPN",
@@ -2630,7 +3224,7 @@
    "source_pubdate": "2026-11-28T23:34:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Tarik Skubal)",
    "title": "Fantasy baseball reactions to MLB offseason trades, signings - ESPN",
@@ -2641,7 +3235,7 @@
    "source_pubdate": "2026-11-28T23:34:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Foster Griffin)",
    "title": "Guardians confirm 3-year, $48 million deal for Foster Griffin; Jose Tena dropped from roster - Cleveland.com",
@@ -2652,7 +3246,29 @@
    "source_pubdate": "2026-11-28T23:34:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Kevin Gausman)",
+   "title": "Sources: Mets extend OF Carson Benge on 8-year, $130M deal - ESPN",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbExCMHByVE1ZMkprNWxvNmkyd3pEM0ZSd1VRLTR6ZHdNTDJaRDVtZHBHUzFaV3BxSndLTXBDanE0UFN0Z1hwbThCY1JlWk94cjBELXMwUTJOWl9MdXAyd1RrR2FtbEdTbFJaVUs1OGxSZkFqa0NaVVFvdGp6U2RiaWV6cDdKSjNzMWlaYnJPRjZxbnRoOTRFXzRHNEY?oc=5",
+   "player": "Kevin Gausman",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-28T23:32:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Brandon Lowe)",
+   "title": "Sources: Mets extend OF Carson Benge on 8-year, $130M deal - ESPN",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbExCMHByVE1ZMkprNWxvNmkyd3pEM0ZSd1VRLTR6ZHdNTDJaRDVtZHBHUzFaV3BxSndLTXBDanE0UFN0Z1hwbThCY1JlWk94cjBELXMwUTJOWl9MdXAyd1RrR2FtbEdTbFJaVUs1OGxSZkFqa0NaVVFvdGp6U2RiaWV6cDdKSjNzMWlaYnJPRjZxbnRoOTRFXzRHNEY?oc=5",
+   "player": "Brandon Lowe",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-28T23:32:00+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Foster Griffin)",
    "title": "Guardians Re-Sign LHP Foster Griffin - MLB.com",
@@ -2663,7 +3279,7 @@
    "source_pubdate": "2026-11-28T23:30:47+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Trevor Rogers)",
    "title": "3 free agents Cubs must sign before expected MLB lockout - Yahoo Sports",
@@ -2674,7 +3290,18 @@
    "source_pubdate": "2026-11-28T23:29:38+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "How much Yankees offered Adrian Morejon before signing with Blue Jays - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOVNHT3MzcVNBT0lUdkdneXE1dm9vck1QeXNvcVFabEpaNFF4aHRyU21QZzFWT0lCVXQzZTI4MHNHdHpvYmh6UFBmS2ZfUnNFaS11OFFiVVRaRHVzY0NvVS15SmFUbnRwOHg5cG0wRUs4SGVLZU8xeUhucEh5QWkydmN3X3ZaTkpNVEVPMnV5YUpKdw?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-28T23:28:18+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Hot Stove Rumors: Yankees, Blue Jays, Suzuki, Braves - MLB.com",
@@ -2685,7 +3312,7 @@
    "source_pubdate": "2026-11-28T23:21:10+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Sonny Gray)",
    "title": "Hot Stove Rumors: Yankees, Blue Jays, Suzuki, Braves - MLB.com",
@@ -2696,7 +3323,7 @@
    "source_pubdate": "2026-11-28T23:21:10+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Luis Arraez)",
    "title": "Hot Stove Rumors: Yankees, Blue Jays, Suzuki, Braves - MLB.com",
@@ -2707,7 +3334,7 @@
    "source_pubdate": "2026-11-28T23:21:10+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Seiya Suzuki)",
    "title": "Hot Stove Rumors: Yankees, Blue Jays, Suzuki, Braves - MLB.com",
@@ -2718,7 +3345,7 @@
    "source_pubdate": "2026-11-28T23:21:10+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Brandon Lowe)",
    "title": "Hot Stove Rumors: Yankees, Blue Jays, Suzuki, Braves - MLB.com",
@@ -2729,7 +3356,7 @@
    "source_pubdate": "2026-11-28T23:21:10+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "ESPN news",
    "title": "Sources: Adrian Morejon, Blue Jays reach $115M contract",
@@ -2740,18 +3367,7 @@
    "source_pubdate": "2026-11-28T23:18:51Z"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Dodgers lose another free agent pitcher to Mets on $39 million contract - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWFNBT2ZuZThsSzZINURXU2wtQk9TMFhWQmVuUlQ2X1JWUHZnRGMtYTdRUnE4a3B2ek9MaTROM2lON2MyTXFvVGVyTUxlQzUxaXBIak4tSEVfMjUxNzBNTldrdTMxUU9wdXVsOGhSdGJ0WkZyTnoxTmI3bHAxU2xzR2hWeTZfNkVXOUhMQ2k2bGE0aVZobmREVUFsQkFqSGRSRG5YUzJUdW5teVQ2cjJsRUZHNFRrQ09YbzdHQTN3RVhWb0s2NFF4Vjh3THh2dw?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T23:15:42+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Martinez, Morejon, Vesia off the board, per reports - Yahoo Sports",
@@ -2762,7 +3378,7 @@
    "source_pubdate": "2026-11-28T23:13:17+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Seiya Suzuki)",
    "title": "MLB's top remaining free agents: Suzuki, Arozarena headline list - Sportsnet.ca",
@@ -2773,29 +3389,18 @@
    "source_pubdate": "2026-11-28T23:11:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "How The White Sox Rotation Looks After Latest Free Agent Signing - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSlgtSko3QjVpTEgwUUhRSXk3cWpST0NKYzB0LWJWN1hLaXJsV21TQjRjZlVBb0daSE9QVEpsY3Q5U1VXRkR4aGdrdC1Ec05LaDUzLXhPUldVY0JPTDV2bmJDNnZpX1h3aFBYUTVMeXFTc2pabVhIZURaRnA1eHBFWlNsMU84cUhTSUx2OQ?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T23:00:40+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Drew Rasmussen)",
+   "source": "Google News (Sonny Gray)",
    "title": "Erik Neander Is Running Out of Time to Salvage Tampa Bay Rays Disappointing Offseason - Yahoo Sports",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMFhoN3JkQ1Q2VWtnMGFkbU9qLVlSXzNfeWl4c2tmSWRFYkpqVWdrbGp4b3NUcWtQYnJheHFDVDZ5aHlRNFZMM05LaDhEUG9ndGVwWExRUmNSVURuQ25mUkh1Si1hOVlsZVk0aHFmMERib2cyeFh1VExqcG1qcGFkY2NrckdkX2tVdWU0OFJZWQ?oc=5",
-   "player": "Drew Rasmussen",
+   "player": "Sonny Gray",
    "team": "",
    "statsapi_transaction_id": null,
    "source_pubdate": "2026-11-28T23:00:40+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "2 top free-agent lefty relievers Twins can still target after Morejon, Vesia signed - Yahoo Sports",
@@ -2806,7 +3411,7 @@
    "source_pubdate": "2026-11-28T22:59:40+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Seiya Suzuki)",
    "title": "Blue Jays Sign Adrian Morejon to Record 115 Million Deal - Limapagi",
@@ -2817,7 +3422,7 @@
    "source_pubdate": "2026-11-28T22:58:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "MLB Trade Rumors (main)",
    "title": "Mets, Carson Benge Agree To Extension",
@@ -2828,18 +3433,7 @@
    "source_pubdate": "2026-11-28T22:56:38+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Philadelphia Phillies Could Pursue Risky Trade for Oneil Cruz - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObHBNbF9ObU1IMnZqbU5PZVd0R0x1Sjg4T2pWNzhtbW9COTA5S2g4ejJxN0M4cWRoc1dQMGFPOHBmdGQ0WkRKVTJodHA3MmRpcXgwYi1CbjRva2dpVGoyYW5ET0pidTcxMnZyNE0xZFBSNjlzZ2RqcHJsRTdvS25ETmstZWlmNENQUDN3YUp4Nzh2aU5WVG9iVQ?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T22:45:13+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "New Yankees Rumors on Surprise Seiya Suzuki Pursuit amid Padres Buzz in MLB Free Agency - Bleacher Report",
@@ -2850,7 +3444,7 @@
    "source_pubdate": "2026-11-28T22:40:41+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Seiya Suzuki)",
    "title": "New Yankees Rumors on Surprise Seiya Suzuki Pursuit amid Padres Buzz in MLB Free Agency - Bleacher Report",
@@ -2861,7 +3455,7 @@
    "source_pubdate": "2026-11-28T22:40:41+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "MLB rumors: Yankees miss out on Adrian Morejon, plus latest on Mets, White Sox, Cardinals, D-backs, Orioles - CBS Sports",
@@ -2872,7 +3466,7 @@
    "source_pubdate": "2026-11-28T22:40:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Yankees lose 2 big-name free agents to rivals 20 minutes apart - Yahoo Sports",
@@ -2883,7 +3477,7 @@
    "source_pubdate": "2026-11-28T22:34:55+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Isaac Paredes)",
    "title": "Astros Emerge as Potential Destination for Randy Arozarena - SuaraGarut.ID",
@@ -2894,7 +3488,18 @@
    "source_pubdate": "2026-11-28T22:33:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (MLB free agency)",
+   "title": "Dodgers lose another free agent pitcher to Mets on $39 million contract - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVFVlWjc2dzBJN3FheEZkNVhhekdqblotUW5fRDJLNXcxME13RFpjdnBUejdlcGhSV3J0dDBhNWFMZkNvYjA1bWlvOHY1THhYWVA0WjhMWEtiM0VpNmtFZVByOVd2dThHbVdLMWJqeVZYeUtJWmR1dkdxVlYtX3FnbVpUQUozaWEzOVBDNA?oc=5",
+   "player": "",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-28T22:27:13+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Tarik Skubal)",
    "title": "Dodgers lose another free agent pitcher to Mets on $39 million contract - Yahoo Sports",
@@ -2905,7 +3510,7 @@
    "source_pubdate": "2026-11-28T22:27:13+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Tarik Skubal)",
    "title": "Alex Vesia Follows Tarik Skubal to Mets on 3-Year Deal - Yahoo Sports",
@@ -2916,7 +3521,7 @@
    "source_pubdate": "2026-11-28T22:24:58+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Reports: Adrian Morej\u00f3n signing record free-agent deal with Blue Jays - San Diego Union-Tribune",
@@ -2927,18 +3532,7 @@
    "source_pubdate": "2026-11-28T22:24:06+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Dodgers May Consider Longer Deal to Keep Tarik Skubal - DodgersBeat",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PY0VLbjRPSEo5ek1MUlI3QVVoS0gwMWJybFotR1NIcndHbUMwUGMtSTY2VXJ5S0hwNGhvVGQ3UnBTSGRxVnNONFJlbGNFUHBzNXVmb2QyeXdKV3Eyc2ZwTXdHZ05HNUsxQ2ZNLWdhMlpidTd2ZUww?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T22:19:22+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Tarik Skubal)",
    "title": "Dodgers May Consider Longer Deal to Keep Tarik Skubal - DodgersBeat",
@@ -2949,7 +3543,7 @@
    "source_pubdate": "2026-11-28T22:19:22+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Adrian Morejon signs with Blue Jays: Toronto adds top reliever on five-year, $115 million deal, per reports - CBS Sports",
@@ -2960,7 +3554,7 @@
    "source_pubdate": "2026-11-28T22:01:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Seiya Suzuki)",
    "title": "Padres Pursue Seiya Suzuki as MLB Lockout Deadline Nears - bsinews.id",
@@ -2971,29 +3565,7 @@
    "source_pubdate": "2026-11-28T22:00:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "ESPN news",
-   "title": "Sources: White Sox, first-time All-Star Nick Martinez agree to 2-year, $44M deal",
-   "link": "https://www.espn.com/mlb/story/_/id/50624714/sources-nick-martinez-white-sox-reach-2-year-44m-deal",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T21:56:27Z"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Trevor Rogers)",
-   "title": "How The Cubs Rotation Looks After Latest Free Agent Signing - roundtable.io",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZkl4T1FqTjlLLTMtMEZJSmxPWlRyeldseE91VjdPLUtTeTNKNVd2Y0lwRjNWb0lubGNIRU5heWY1S2ZKZVpPX2ZEQTlpX3k0WkVmOXpiRC1FZWJ2ZTRraG1FVWtuRjM0R296VUZKOVU5bk1HVlpudkI0SWd0YWhOOVg5ZkdBcG16NDNxRXBGMlNHSnNtVUZBUkdacnJUNUJWa0x4Z01WMEQ?oc=5",
-   "player": "Trevor Rogers",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T21:55:46+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Seiya Suzuki)",
    "title": "Yankees Enter Race for Seiya Suzuki as Padres Pursue Outfielder - Demokratis.co.id",
@@ -3004,18 +3576,29 @@
    "source_pubdate": "2026-11-28T21:54:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "How The Cubs Rotation Looks After Latest Free Agent Signing - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPazkzRDRMQ0VZRlhDTVl4dXU0SllDMnZDWjNxTlRtSmc4N0tIWGxGYmZuOE53dllDNXpJX1RKTV9nZ3pVUHYyZkFhOElPb0dJMWhsUkIwN3ZsaXl0ckg4YjBWWS1UY2poYWF5Um41LXQxbjlMZjZWZzR2bVZaZXNJMzBaSnczV2swY3lfbWs0VQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZjBYbGo5ejhxYW44NU5Rek9WSkg2Wm1HN1F5anVLdnZoUFplaWQwaXdlUW5JMEp4UFdjOEN0SHRTYThYaTFpX2cyS3VEVUtVVXlmWEc0LThlRndJU2pYT2hPZll3ZjRrQW5KN1RJSFFuOE9YbGNBMWhEZ0hURERYWnI1QkgyUWtlaDNFMw?oc=5",
    "player": "",
    "team": "",
    "statsapi_transaction_id": null,
    "source_pubdate": "2026-11-28T21:53:09+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
+   "lane": "REPORTED",
+   "source": "Google News (Trevor Rogers)",
+   "title": "How The Cubs Rotation Looks After Latest Free Agent Signing - Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZjBYbGo5ejhxYW44NU5Rek9WSkg2Wm1HN1F5anVLdnZoUFplaWQwaXdlUW5JMEp4UFdjOEN0SHRTYThYaTFpX2cyS3VEVUtVVXlmWEc0LThlRndJU2pYT2hPZll3ZjRrQW5KN1RJSFFuOE9YbGNBMWhEZ0hURERYWnI1QkgyUWtlaDNFMw?oc=5",
+   "player": "Trevor Rogers",
+   "team": "",
+   "statsapi_transaction_id": null,
+   "source_pubdate": "2026-11-28T21:53:09+00:00"
+  },
+  {
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Kevin Gausman)",
    "title": "How The Cubs Rotation Looks After Latest Free Agent Signing - Yahoo Sports",
@@ -3026,7 +3609,7 @@
    "source_pubdate": "2026-11-28T21:53:09+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Rays Rotation Depth Will Be Tested With Nick Martinez Leaving in Free Agency - Sports Illustrated",
@@ -3037,7 +3620,7 @@
    "source_pubdate": "2026-11-28T21:37:39+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "MLB Insiders Drop Major Update on Dodgers' Free Agency Plans Before Lockout - Yahoo Sports",
@@ -3048,7 +3631,7 @@
    "source_pubdate": "2026-11-28T21:37:31+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Tarik Skubal)",
    "title": "MLB Insiders Drop Major Update on Dodgers' Free Agency Plans Before Lockout - Sports Illustrated",
@@ -3059,7 +3642,7 @@
    "source_pubdate": "2026-11-28T21:37:30+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Seiya Suzuki)",
    "title": "Blue Jays Target Seiya Suzuki After Signing Jazz Chisholm Jr - Limapagi",
@@ -3070,7 +3653,7 @@
    "source_pubdate": "2026-11-28T21:34:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Boston Red Sox Roster: Does Team Have Enough Veteran Leaders? - Yahoo Sports",
@@ -3081,7 +3664,7 @@
    "source_pubdate": "2026-11-28T21:30:21+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Sonny Gray)",
    "title": "Boston Red Sox Roster: Does Team Have Enough Veteran Leaders? - Yahoo Sports",
@@ -3092,7 +3675,7 @@
    "source_pubdate": "2026-11-28T21:30:21+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Seiya Suzuki)",
    "title": "Yankees Join Padres in Pursuit of Seiya Suzuki - Peradaban.id",
@@ -3103,7 +3686,7 @@
    "source_pubdate": "2026-11-28T21:30:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "Padres Lose Free Agent Starting Pitcher to St. Louis Cardinals - Sports Illustrated",
@@ -3114,7 +3697,7 @@
    "source_pubdate": "2026-11-28T21:18:25+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (MLB free agency)",
    "title": "MLB Free Agency Buzz: Chicago White Sox Add 2026 All-Star - FOX Sports",
@@ -3125,7 +3708,7 @@
    "source_pubdate": "2026-11-28T21:13:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Tarik Skubal)",
    "title": "MLB Free Agency Buzz: Chicago White Sox Add 2026 All-Star - FOX Sports",
@@ -3136,7 +3719,7 @@
    "source_pubdate": "2026-11-28T21:13:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (William Contreras)",
    "title": "MLB Free Agency Buzz: Chicago White Sox Add 2026 All-Star - FOX Sports",
@@ -3147,7 +3730,7 @@
    "source_pubdate": "2026-11-28T21:13:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Drew Rasmussen)",
    "title": "MLB Free Agency Buzz: Chicago White Sox Add 2026 All-Star - FOX Sports",
@@ -3158,7 +3741,7 @@
    "source_pubdate": "2026-11-28T21:13:00+00:00"
   },
   {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
+   "pulled_at": "2026-11-29T16:19:38.472907+00:00",
    "lane": "REPORTED",
    "source": "Google News (Trevor Rogers)",
    "title": "MLB Free Agency Buzz: Chicago White Sox Add 2026 All-Star - FOX Sports",
@@ -3167,589 +3750,6 @@
    "team": "",
    "statsapi_transaction_id": null,
    "source_pubdate": "2026-11-28T21:13:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Sonny Gray)",
-   "title": "MLB Free Agency Buzz: Chicago White Sox Add 2026 All-Star - FOX Sports",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY1ZpYlJ6OGlUb2Qtb1Zza3Zja21aWjNiQlQ0S0Z2V2duTFFpVmdFS0RHSlFoUVNHTnJQYlRoOXFhQUxyTXdkZ1ZPcUFBaTloRVFzOHZqeC00NHI1M0V1ZENCQUtwUlczMm9FLWF0aVc1anREa1FWVFFvZ2NvdGhuVlNCbDZJUQ?oc=5",
-   "player": "Sonny Gray",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T21:13:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Kevin Gausman)",
-   "title": "MLB Free Agency Buzz: Chicago White Sox Add 2026 All-Star - FOX Sports",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY1ZpYlJ6OGlUb2Qtb1Zza3Zja21aWjNiQlQ0S0Z2V2duTFFpVmdFS0RHSlFoUVNHTnJQYlRoOXFhQUxyTXdkZ1ZPcUFBaTloRVFzOHZqeC00NHI1M0V1ZENCQUtwUlczMm9FLWF0aVc1anREa1FWVFFvZ2NvdGhuVlNCbDZJUQ?oc=5",
-   "player": "Kevin Gausman",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T21:13:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Seiya Suzuki)",
-   "title": "MLB Free Agency Buzz: Chicago White Sox Add 2026 All-Star - FOX Sports",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY1ZpYlJ6OGlUb2Qtb1Zza3Zja21aWjNiQlQ0S0Z2V2duTFFpVmdFS0RHSlFoUVNHTnJQYlRoOXFhQUxyTXdkZ1ZPcUFBaTloRVFzOHZqeC00NHI1M0V1ZENCQUtwUlczMm9FLWF0aVc1anREa1FWVFFvZ2NvdGhuVlNCbDZJUQ?oc=5",
-   "player": "Seiya Suzuki",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T21:13:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Cardinals to sign free-agent pitcher Griffin Canning, per reports - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaXpmbXBQd0tlSEsydVdhRElHUDBIb0tzbG51ekRXbkc4dGtpQnlZUTd3VUZIbXdCRkMyX25sN0xnQXB6ZTlkQzJObFBqd2RkTjF2cjdnRHpRV09jbkY2Ylczb2UyU0N3SElyZ1M0cVdiVTE0V0g0VUVtbWxXdEVDMmtKUXY0TGt5NW9jMW1odw?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T21:07:15+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Foster Griffin)",
-   "title": "Cardinals to sign free-agent pitcher Griffin Canning, per reports - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaXpmbXBQd0tlSEsydVdhRElHUDBIb0tzbG51ekRXbkc4dGtpQnlZUTd3VUZIbXdCRkMyX25sN0xnQXB6ZTlkQzJObFBqd2RkTjF2cjdnRHpRV09jbkY2Ylczb2UyU0N3SElyZ1M0cVdiVTE0V0g0VUVtbWxXdEVDMmtKUXY0TGt5NW9jMW1odw?oc=5",
-   "player": "Foster Griffin",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T21:07:15+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Nick Martinez signing with White Sox on $44 million contract as potential Mets option comes off board - New York Post",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ3VwbGsyS2ZVTnNYbDJYWHV0SlpIYkw5YjhMVWZCUmdmRmZTYWFXZHcwNk1WbmlJajVKUDVXeTJ1MlFFSDlTMFZVZmtRUjl4YjNLUEZfZ2VoYndJZG01ckZlUkpQNnVOWmRJcmVrc2xEd0ZhU194Z3UxY1ZpeHJKOTAxREZkTFRZcmdwblZXNUdsM3hVdXVZa3NYbHV6dWJWQTRfNmdqbVUyQQ?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T20:56:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "MLB Trade Rumors (main)",
-   "title": "Cardinals To Sign Griffin Canning",
-   "link": "https://www.mlbtraderumors.com/2026/11/cardinals-to-sign-griffin-canning.html",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T20:54:17+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Cardinals To Sign Griffin Canning - MLB Trade Rumors",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQam9mSzFHU1F3U0xyT01EUTM3RHJrVWJwSnM4NXZFUFhqdjRFSUNVa3ZUOFpEZUJxaHVsTFVvSTdzY0Nsd25CRzBTSWFLM0hpOWtMa25qdTVMODhrNzFsWnhWR0Z4azdSNEdaNjVoQVhUNTZJN3I3MkI2NVpPaEdmQUJmNA?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T20:54:17+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "MLB.com (ATL)",
-   "title": "Dub\u00f3n inks 3-year, $30 million deal to stay in Atlanta",
-   "link": "https://www.mlb.com/braves/news/mauricio-dubon-contract-braves",
-   "player": "",
-   "team": "Braves",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T20:52:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Sources: White Sox, first-time All-Star Nick Martinez agree to 2-year, $44M deal - ESPN",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdGtHclQyNV96S2Y3NVhnOFdTTkd3YXZ5U2Q4UDdDa2hHRERBVGpKX0JaY09RMndHemk1amxrZktzYWpVYTZfemJVbWFmLXZQQlFLbVlta0pNR05lQjd5N2VyZUR2cUJ2LS10YWZjcC1nY3A5MjdHVUpQbTFkY3NmQzhJbFA1aHpaYUdsTGRJMVc3Qm5DM1BXN2hNUTgyTm8?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T20:50:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Nick Martinez Joins White Sox, Latest MLB Rumors on Contract Info After World Series Run with Rays - Bleacher Report",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPREluZ3FsbDJvalU4ajJyVGVFLTNNZ1pqVWVET2R4TWNEdU51dE5fWmoyOGNDZXFMcEdLbUxOTXBnYjNuU3owamdwejNxTEUzZUluS1ZUaVUxU1JIT25YYmFRYnVxamVVWjltYnY3cFVESW1jNXlSMy1ZMVQ4ZXhFbkZXZ3ctQTZwQVdFSVdfcmdIeEFvMzFsUk8zZGJwd1Fac25Qc0htcW5rN1VMc2hrRkFoaEpCWnFnZUdVREdzMlVUWkFKczBPQ1dTQlI4M0U?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T20:49:40+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "MLB Trade Rumors (main)",
-   "title": "White Sox Sign Nick Martinez",
-   "link": "https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T20:44:38+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Seattle Mariners Free Agency: Luke Raley Nearing a Deal With Team's American League West Rival - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNmtXMk1YVmJjdUJxVGd2WF9VVGtMVElXWnpsQUZ6WE5zUlVGRDZ2NEQ5S0xlb0Q1YUM0TWo0dzhPWnBBcEJYQjR2dFhqT3hHMUtNcUlhYklsNDNabE5qUEc1RXpWUjlueEdxbnhpVEx0WFdGdThJdVdqTmc4QU5EQ3RaMjhSS1pkZXp0Q2VORQ?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T20:21:19+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Braves re-sign Tyler Mahle, Mauricio Dub\u00f3n on multi-year deals as they look to remain atop NL East - CBS Sports",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSldlZklNVHBxRlFwWnI1cjdBZ3VpMHlsVG1VUzJuMG92LXVhVmtaeG0tdkN1RzJVQlFfLVZmeHZvX3JTQnVHSjNaUGJud24zVHVURy10NDFXaF91S2gzdmdkX2w5Nl82VGFISlJYU19MbkFCcU42VEgyVGVCeGt0VGMzZm1wUQ?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T20:10:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Dodgers Prioritizing MiLB Depth Over Big Free Agency Moves: Report - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSjdTemx3RXBJLWoyTW9tNGdJdnJQaGduYl9fSncwa3NxQUFqZ3RRNzA3OTV5VkRqdUNzQ0JKSXR1aXNnS3BHWV9oa0huVTZEU0lzbXU2ZWduY2sybHpsVGZyai05MmFMU3dLM2VvNEtCaG1Nb1k4YU55S1Z2Y3dTb3pwZWxsT00xNFc0TTJ6a2tpcUU?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T20:00:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "MLB Trade Rumors (main)",
-   "title": "Braves Re-Sign Mauricio Dubon",
-   "link": "https://www.mlbtraderumors.com/2026/11/braves-re-sign-mauricio-dubon.html",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T19:46:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "MLB Trade Rumors (ATL)",
-   "title": "Braves Re-Sign Mauricio Dubon",
-   "link": "https://www.mlbtraderumors.com/2026/11/braves-re-sign-mauricio-dubon.html",
-   "player": "",
-   "team": "Braves",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T19:46:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Braves Re-Sign Mauricio Dubon - MLB Trade Rumors",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HTjhaZnk5dEpJYk9GaXU2VUR1X0tCMDZvVUtuOTdqSDhfUEdXTmhPamJJaUh6ZDVFWmRWZFJHMlkzQjZWeExyaDBLS2VZNW5oS05JRmxLY0Z4eUQ2ZzZMWkJTVHJOZzNzRnVoa3dyN2RIbzBYM3NWVnlvcERwQQ?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T19:46:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "MLB.com (ARI)",
-   "title": "D-backs nab Japanese righty Takahashi on 1-year deal",
-   "link": "https://www.mlb.com/dbacks/news/kona-takahashi-diamondbacks-deal",
-   "player": "",
-   "team": "Diamondbacks",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T19:35:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "MLB Trade Rumors (main)",
-   "title": "Diamondbacks Sign Kona Takahashi",
-   "link": "https://www.mlbtraderumors.com/2026/11/diamondbacks-to-sign-kona-takahashi.html",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T19:32:56+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "MLB Trade Rumors (ARI)",
-   "title": "Diamondbacks Sign Kona Takahashi",
-   "link": "https://www.mlbtraderumors.com/2026/11/diamondbacks-to-sign-kona-takahashi.html",
-   "player": "",
-   "team": "Diamondbacks",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T19:32:56+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "MLB Rumors: Cardinals fishing for pitching, Seiya Suzuki finalists and more - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaURVOWNxZHJsNWFMbmVhOVRJMTdjR1FJaDlyMm41M1Z2c19qVGx4STcyUm8tVmduMmYtM2t1WjFTTTJsT1lJbGdSRUt2UHRIaFU2VWtxUjJUbFF0cVlzS3FkVVpkOV9KbkVhSmd4cVRyVnFXa21MMENkaWVEOWhCRHlZTnp5Ykd3ZWVXZ053?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T19:30:39+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Seiya Suzuki)",
-   "title": "MLB Rumors: Cardinals fishing for pitching, Seiya Suzuki finalists and more - FanSided",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVnZqZHVZZGg2WGFwTlBreHJhWUtlWkRrNmZjTHo4UTFiNlZIWjBWckdBSUppU0E3bF9vSnFqU1JnMG9GQ0FCcDJaNGhITUQwUmdQMml2clZTZHpvY09vLUJHeEhEUnpDNjhWWGNGS2xEZjNZWDRpR0U0WTJxT25BTVhZRDZQMmFyb1hnZ0JKRmpQOFZXdjZ2LUIzeGpvcE0?oc=5",
-   "player": "Seiya Suzuki",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T19:30:38+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "MLB Trade Rumors (TOR)",
-   "title": "Blue Jays Sign Omar Martinez To Minors Contract",
-   "link": "https://www.mlbtraderumors.com/2026/11/blue-jays-sign-omar-martinez-to-minors-contract.html",
-   "player": "",
-   "team": "Blue Jays",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T19:27:09+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "The Orioles Must Trade For A Lefty Starter. The Remaining Free Agents Are Not Good Enough - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVFVLenZldVVQSXZEamV4a05WWlRtX3h1UlA1SDMtNmF6eG4zblVGcEk0emc2Tlc1TXQ3YkhiSThVdlVFLVJZMUVKVFVEbmkxUnpMeEtNWE9GNjlVdlpDTVNIaTd0dVJBZ1hCYTR5SUNkY0hEYi1fY2NIeHBNQ1dBZFN2bnUwdDl1aUxOaTZB?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T19:18:08+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Padres Confirmed to Be Targeting These 4 Players in Free Agency as Options Dwindle - Sports Illustrated",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXJ6dWF3clQta1dEcU9jb1NSWXh3cnI1azdDbmJoaF9SSVU5WjB4V1pMem5NaTVIaTlyaEpBOU9USFFrS3hOamwwU3dBclRHb2pMTi1pR3Y4V1VuellycFJOX0lKTkJ2TXFMUklGV3duMTBFamVQQkJlR3VncVhqcXZ6eWhVY2MwT00yWXpCYzR1ZEU?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T19:07:05+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Michael King)",
-   "title": "Padres Confirmed to Be Targeting These 4 Players in Free Agency as Options Dwindle - Sports Illustrated",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOXJ6dWF3clQta1dEcU9jb1NSWXh3cnI1azdDbmJoaF9SSVU5WjB4V1pMem5NaTVIaTlyaEpBOU9USFFrS3hOamwwU3dBclRHb2pMTi1pR3Y4V1VuellycFJOX0lKTkJ2TXFMUklGV3duMTBFamVQQkJlR3VncVhqcXZ6eWhVY2MwT00yWXpCYzR1ZEU?oc=5",
-   "player": "Michael King",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T19:07:05+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "The Cubs have been one of the busiest teams this offseason, but is it enough? - CBS Sports",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMmhlRHNfMzRZRGFMQkpmS2h0THpwbmV5azFPSkFOWDBkcjhkSXZJbHRDOHcxOWx2TVVrdUtib3o2SUlNQXd2T2JGV09ITmI0bXc0REJRUnF6VU9Pc0YzdThxaFFCUnpnT0dTdnF6dXhaYUZidk9xWjZFX3FaaXBCdGktQWw3Zw?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T19:06:15+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Trevor Rogers)",
-   "title": "The Cubs have been one of the busiest teams this offseason, but is it enough? - CBS Sports",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMmhlRHNfMzRZRGFMQkpmS2h0THpwbmV5azFPSkFOWDBkcjhkSXZJbHRDOHcxOWx2TVVrdUtib3o2SUlNQXd2T2JGV09ITmI0bXc0REJRUnF6VU9Pc0YzdThxaFFCUnpnT0dTdnF6dXhaYUZidk9xWjZFX3FaaXBCdGktQWw3Zw?oc=5",
-   "player": "Trevor Rogers",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T19:06:15+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Tarik Skubal)",
-   "title": "3 Pitchers the Dodgers Could Target to Replace Tarik Skubal in 2027 Starting Rotation - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRDFFaVBfWFNkOGRiX3RsNHdzNjlOY2FLNWhVYXFRQldJMFY1djBwZGFoTTEwUUhMWTZzYUR2RDFfN2NhS3BRVERQYlRKUVZFWDBoTnNuNW5VR0huMHVoYlI3MzRYZEFmdExjajVCOHN2d0hzSjA5X3VDWHFLbktMcnlybjNMWEJEaHNqTA?oc=5",
-   "player": "Tarik Skubal",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T19:04:30+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Yankees reportedly in pursuit of flamethrowing LHP Morejon - MLB.com",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc1J6NUxwWGhfUHFUTUlRNExXeHpXd1ZnSVJOZnV4M3V2YmlqV0pPdXdDQlFtSEtMUEZWdkNxYXZPU0VFdlVNLWJscXlWZXVNNDJMT1BUX3N3VkpVc2RMWlRLQ3R4QTdQQXFrWjhhZEJIWU0tOHpqNkNqLUFqNXdJUGV4cURzS3FxRUJXUGJiRnc?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T18:51:08+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "What\u2019s the Reason for the Guardians\u2019 Spending Spree? - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbUVhYlVIeUpKdkRQVXNuZ3Zxd3JiM1dEVUtSUzFwRm1yS0FBcXVMOS0yV3AwTGVfX25NTzlmVFpPNFpjTWJMUFFBWW5sREFULVBHTDV2WDl5QjV6ck55U3o2NjZsOU9LUl9ya3k3TTlxMjRRMTc0S2l0UU1ZaDJzTmxYVHdnSzNFQTNEOA?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T18:35:04+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Foster Griffin)",
-   "title": "What\u2019s the Reason for the Guardians\u2019 Spending Spree? - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbUVhYlVIeUpKdkRQVXNuZ3Zxd3JiM1dEVUtSUzFwRm1yS0FBcXVMOS0yV3AwTGVfX25NTzlmVFpPNFpjTWJMUFFBWW5sREFULVBHTDV2WDl5QjV6ck55U3o2NjZsOU9LUl9ya3k3TTlxMjRRMTc0S2l0UU1ZaDJzTmxYVHdnSzNFQTNEOA?oc=5",
-   "player": "Foster Griffin",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T18:35:04+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Los Angeles Angels Predicted To Sign Silver Slugger Award Winner to $92 Million Contract - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaXd5TzA5QjFvNEZGaWpWS1BObWg2XzdnaTZjNjdtZWxuVjZnX0ktVUFTQ0JIMTZLSDhWemhQa0I3YjgtWXdVZzBkT1VxWHYxejAxSExtUy1vSDZHVUtCakVQZDlvLTZMZzlHbTVHQzg1Sm13Ul9HUS1PZVFvUjZwQkh6ek1aRG5lQ1FOMk5IUQ?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T18:28:20+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Brandon Lowe)",
-   "title": "Los Angeles Angels Predicted To Sign Silver Slugger Award Winner to $92 Million Contract - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaXd5TzA5QjFvNEZGaWpWS1BObWg2XzdnaTZjNjdtZWxuVjZnX0ktVUFTQ0JIMTZLSDhWemhQa0I3YjgtWXdVZzBkT1VxWHYxejAxSExtUy1vSDZHVUtCakVQZDlvLTZMZzlHbTVHQzg1Sm13Ul9HUS1PZVFvUjZwQkh6ek1aRG5lQ1FOMk5IUQ?oc=5",
-   "player": "Brandon Lowe",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T18:28:20+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "MLB rumors: Adrian Morejon could set new record contract for reliever as talks with Yankees, Blue Jays continue - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc25IMTg0RHRQVm9QNVVwWWs5aS1nY0g1TGczZjZ4Z2RYS25XcUI5Mk5WLWtrczkzcUVQZ2ZEOFhWZXloVVhreTc4VHhPbExEdjJfc1dFSlFBbzZsWHVlQmdnYVFUTFY0aUl6OGowa25EbXVzalZ0LUFlWGQ1RUUtWkp0VkZrV0ZzVW8yUQ?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T18:18:31+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "The Yankees going all-in for Adrian Morejon at $100M is a necessary evil - FanSided",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV1pxcDF2V0dIeEhScEJrUHlXckQ2bXJXZTZheV9IVUdYYWJkVHRPLVdrUE5wTnNBQlNEekxEZE0tcEdTQlp4cVMwbnZXbFpzVGxvdzhjRzJ1TDNIZW9ldFlia21IT2FYTnZMeDZtTHN1YUtZRXdKTFRmeXp5ejZxeWQ3R1dNclBoUERYb1JEb3pMZG1nQ1F3RC1Jb2E?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T18:16:48+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Mariners May Have to Outbid Padres to Win Seiya Suzuki Free Agency Race - Sports Illustrated",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmdfT0ltNHk4MzRCVjI0dDFtRjZXSE4xSEpsQzEzZlM3c3hXSWc3TEYzeU9lNVlta3JFc1M0TnJpazJyM2xHdXkwOHc0V0RIQWZlMllxcGp1ZEdiYWlMN1lNVk1XYXFTTUJURUM4eHRuOVNqV3k1bTFONVQ5UXpnakFiYzhoeW15LXAtZEJtTDU3amtULXJUQVJiR2IyakpMdmdFbjZhZzYtTVFH?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T18:12:16+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Seiya Suzuki)",
-   "title": "Mariners May Have to Outbid Padres to Win Seiya Suzuki Free Agency Race - Sports Illustrated",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmdfT0ltNHk4MzRCVjI0dDFtRjZXSE4xSEpsQzEzZlM3c3hXSWc3TEYzeU9lNVlta3JFc1M0TnJpazJyM2xHdXkwOHc0V0RIQWZlMllxcGp1ZEdiYWlMN1lNVk1XYXFTTUJURUM4eHRuOVNqV3k1bTFONVQ5UXpnakFiYzhoeW15LXAtZEJtTDU3amtULXJUQVJiR2IyakpMdmdFbjZhZzYtTVFH?oc=5",
-   "player": "Seiya Suzuki",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T18:12:16+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Tyler Mahle returning to Braves on $40 million contract - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSWtjSUdaN01jaDdROU1UbmNuRHVxYjdEeXVFNm5QV3hKeklNdkJ6eWhNVTJXbFZhOGwzclFHdUFxUHBsMDgyUWhsUXRrWTZweEt6ZjFadE4tdHlwRHdjS0Z6VEVjaE4yTUVaNUQ3WlBpRGQ3eU1VTmNCamh4S2xOTjcyNUw2NjVGa2xXMQ?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T18:10:13+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Brandon Lowe)",
-   "title": "Pirates' Priority is Reportedly Keeping Brandon Lowe Around, but Lockout Is Coming - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVHZfVm1uYXBVZVhfUGgtMFJTQUs3SEhLemhUU1F3SWVXd3IxelpfaXZJVnJVcUdudEhlWnE0VXo3LXY2UnNHZmxXeHo3aGxxTmlsOUZqZWpodmdjZ2UzdmI4WmxfWkFOQUJKN055ZGM4c2ZHckJ5c3g2YzJEekNkdVNxdmsxVGRvQWV6MnBvV1RtdEhSaUswUU13WXQ?oc=5",
-   "player": "Brandon Lowe",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T18:00:04+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "MLB.com (ATL)",
-   "title": "Mahle staying with Braves on 2-year, $40 million deal",
-   "link": "https://www.mlb.com/braves/news/tyler-mahle-braves-contract",
-   "player": "",
-   "team": "Braves",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T18:00:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Dodgers Free Agent Infielder Signs With Former Team - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdnR5dGlUcjhaV2EzUXowS2hvRW9NeHd1V2tWUjBaaGctZm96eWplcEg5NC1CY2JsYVNMbkxCT0JLN0wtbkhMZVZjUXk4a1N5RjZPa3lTVXliek04OXFBZ0RSUVpmY0VtRTVCM0JTSkNFUi0zd1dWSURIUHFLVnJDNXFrb0VPMnVXX29leS0xVnc?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T18:00:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Preparing For The Next Wave Of \u201cBaseball News\u201d - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWUZVcDhrRDhCc0pTaHdTM0xwLTNzTi1mQmxXSTFpQXdfQjVUdHVEVGFRMTFCUUh3U21QZE92ZHFuWGt4N0EzVDd4VVBjM0dxcjZlcGEtbHplNURvTXdRQS05b3FXaGJTcGkwY2k2SDdnTzBGTEFFd3RjbEtPUmlOZDk3Y1NyR09TWkxteUxVbw?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T17:59:57+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Braves bolster rotation by signing Mahle to 2-year, $40 million deal after strong 9-game audition - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWx2WjNTY1BQZExCMFNKU3FoOHd5WVVRZU1ScTRXcENNenZVMDFwaUN1cXNYTFhETXhXZUU2RmhUNUpIUzZ3M2RfM2pHR25SbVF5ckdSYnF2aHZzaTFuSU1oSE5CSnRuSHBTc2E1Vm83VTZBc1BDTzNYZjhseDhTMDVxUVpLT0NmZVdBRWVGazZTcW5O?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T17:53:53+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Brandon Lowe)",
-   "title": "How Pirates can replace Brandon Lowe amid rumored Yankees interest - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbEhyNkRYajRITGtPQXZfU2lzSzJDVHZOTkI2ajM4bmFveUNMVVlILXZmd083c2dsVnp1Tm5WeHJTdXhFUy1jM1Z6emN6eUxlem5hN2R5NVBvWTFGbXRIYnhGQlJDVy13RlBycjdPTUpWNi1jdTFST2tVQlpKTUNOVDhrT0h1MzROY1I5RW8wZw?oc=5",
-   "player": "Brandon Lowe",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T17:30:04+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Seiya Suzuki)",
-   "title": "Philadelphia Phillies Receive Massive Seiya Suzuki Update - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZDE0WUJnOTVCSVNycTdSRWVEM2o5Q0lxSmRRaGRLWThvVFItRmZRZzQ0OHBQeWtXVWN0eFNvTzM0SnUtN1pJMWdrZGdvNmd1RFpfcXJQUTJxU0VNY3J5SFhnSmd2WjVtU1RlY0ctekYwWV96Zk4wSV9MRGY3Z2lyTXplRXFPdEhMZGg5bzVmczB2Z1RkcDBEdFZkU0Q?oc=5",
-   "player": "Seiya Suzuki",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T17:19:27+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "FREE AGENT STARTERS: These Starting Pitchers Are The BEST FIT For What The St. Louis Cardinals Need - THV11",
-   "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNbE1DdFdmNkxCdFM4bEhCZEVmNmpIWVg3dm1pMmpaYnoxNTBJdXc5aC1pekQ4TDR1MmhJZ05CYkdtLXpla1R6aURZMUhRY1BYc2VQaDV2NklVT1M1R0pMSzBjZkpPY0x0WXU3SUhxNmNXTXZGdG9Qdllla2VSZFg2ZVZoOEhWdXJqTmxBdUEtRERZOVRUaElSZWJ5c0Fzbms0Tk1rOFB4d2hkOExzVGpTS25TSjhtRl9HVWVFNW92Z056SEN6cHE3dTFXMk1MUmtiUXUxSE8wMnhYZHVtZG5LOGdFMFVNWkd6aTNzczNoMHMycjJna1BmdnZ6YUpodmcxa1JZbDM2LTFvWXR1RGdDaVJ1OWVXTGdTaER5eENTSFVBYTNsU2dRclJ6bzRwLWFCbTlCME9KM1Vodw?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T17:16:07+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Where Adrian Morejon's Market Stands Days Before Lockout - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTEFaQmhsOWdYOTI4NUh1QnpYMUxjV19TUVJ3T2V5NXJqUW1TZzd2eVVlVWl2aTV3VF9Rd3pJUTlaUV9GZ2NIZGRjbzEwUVdtVU8tNkkxbTZBMkdDY2hRUDNwbjBnTjFlY0tZYWltRGJLYzBJM0hqYUdYSjVhQzNJRzA1LWdDZkFMbEJZTC02VlhKQQ?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T17:13:25+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "FREE AGENT STARTERS: These Starting Pitchers Are The BEST FIT For What The St. Louis Cardinals Need - 13newsnow.com",
-   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPUVZHR3FablhSLXpVcExxS0FuN2s5UGdlTV8zbVVERjBkZ1JrcjFwVDk3WkhkMmQwZ2s3X084bm9OUjJZaDFPcDRBckJDYXVjdXFpVVI1RE1XZFBtVmY2NjhJc2ZTQTJuMkJKYkF6V09UTmU2LW9IUnVFQzYtdFdDTDFYUDJBZFF0cy1EY2NGSmQxalg1T1p3UzluUFM4MjllRDVCT1VQVmxkdXZhRFp3UXJjZE5sQWZ2S1NTTGxmcXBZR1J0dU5VemlYenRTRjU1Y0JudFllOUFoV3I2WlVMVTJhZUFvN0l1LUVzcG9Qd2NtbmVOMVJTdEpXMjdBTmdNeEQ5YnNITVpYOWszWUJ5WFZRTEpBSWQ2dVhsNlNhWm1scXZLUXdBSDY5UVhFd04yQjMxYUF1QW51X2RFdGNj?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T17:09:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (MLB free agency)",
-   "title": "Braves bring back RHP Tyler Mahle on 2-year, $40M deal - Yahoo Sports",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1Z6TWtMVjlPZWZkQmttMEJTcFRndVFTSVlFeDIzb2huQTVhMjA5TDFMYnppaWRGcVAxYzNPbktKZjNZZnZNbl9Oa0FCZEhzSnF6bVU1a3R4WDJHOE9BQlZCUjdqNVkxeEpzSDdqM3hRd25RTHRfdzNyTko4dDRpdjg1QjBVWjFmQXZJQUFtdnIxeGNnWjFhLS1oUlpkMWFRWHo2a05RUzF0cmlINmxmbHRUaEN5WnJrSmc?oc=5",
-   "player": "",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T17:02:21+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "Google News (Sonny Gray)",
-   "title": "Dodgers turn to minor-league market as free-agent spending slows - Chosunbiz",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CQWVVc2QwaXVhbXh3THhzMV81SG14TWo3bW9oODh3NnlLcnZBTWxBQ0lRTHNRWDVlMG5Cdi1iNGpuV1FxNDM0ekVmc2F4SU1jcmdqMDYwTXBWLUhyVHZ3ZzVzWFNSdW1aT1BobEsyMWhhRGExUXhaSzBWcXpoX1HSAZMBQVVfeXFMTjJyODk3YjhDRWN1QUhVYWdjSF9pbmhPb1BMaFpobXdQbTlBdXZqR043MXc2dGV6X0syLXZVX0NYTVUxcFQwZ2VPc19wTWdCc1FaUUNaWlpCdWs4N2RNaWpSdXZCMHNTZDluX1dvYnRxM19yYmpGaUZpcUxVMFdrVTJUclUxWHBCSVpVM2NVT2d4NDZF?oc=5",
-   "player": "Sonny Gray",
-   "team": "",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T17:00:00+00:00"
-  },
-  {
-   "pulled_at": "2026-11-29T10:19:04.455648+00:00",
-   "lane": "REPORTED",
-   "source": "MLB Trade Rumors (ATL)",
-   "title": "Braves Sign Tyler Mahle",
-   "link": "https://www.mlbtraderumors.com/2026/11/braves-sign-tyler-mahle.html",
-   "player": "",
-   "team": "Braves",
-   "statsapi_transaction_id": null,
-   "source_pubdate": "2026-11-28T16:58:00+00:00"
   }
  ]
 }
