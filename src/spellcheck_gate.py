@@ -43,7 +43,8 @@ WHITELIST = {
     "giants", "texas", "rangers", "toronto", "blue", "washington",
     "nationals", "oakland", "athletics", "ath", "az", "diamondbacks",
     # people / roster
-    "misiorowski", "judge", "aaron", "soto",
+    "misiorowski", "judge", "aaron", "soto", "bastian",
+    # Cycle 184: Jordan Bastian (MLB.com) — byline on the Fig. 23 Itoh note
     # Cycle 48 (HS-2) vocabulary — verified correct spellings
     "sauer", "misprices", "mispricing", "underprices", "workpaper",
     # Cycle 49 (OPT-1) vocabulary — verified correct spellings
